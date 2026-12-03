@@ -297,15 +297,15 @@
 
 ## Материалы для наставников
 
-- Презентация
+- [Презентация для занятия](slides/workshop-slides.pdf) 
 
 Другие рекомендуемые материалы для погружения:
 
 - Программирование в Берлоге –
-  [<https://platform.kruzhok.org/programming>](https://platform.kruzhok.org/programming)
+  [https://platform.kruzhok.org/programming](https://platform.kruzhok.org/programming)
 - Онлайн-курс «Программирование автономных систем на примере игры «Берлога: Защита пасеки»
   –
-  [<https://www.lektorium.tv/programmirovanie-avtonomnyh-sistem>](https://www.lektorium.tv/programmirovanie-avtonomnyh-sistem)
+  [https://www.lektorium.tv/programmirovanie-avtonomnyh-sistem](https://www.lektorium.tv/programmirovanie-avtonomnyh-sistem)
 
 ## Материалы для участников
 
