@@ -10,7 +10,7 @@ Our course consists of the following parts:
   course exists and gives an introduction to programming cyber-physical systems.
 - The next three modules ([3](03-apiary-defence.md), [4](04-states.md), [5](05-events.md))
   show how to play and program in "Apiary Defence" and introduce the basics of the extended
-  hierarchical state machine programming (HSM) language—states and events.
+  hierarchical state machine programming (HSM) language — states and events.
 - Modules [6](06-oop.md), [7](07-hsm-outside-game.md), and [8](08-complex-tasks.md) let you
   study the features of state machine programming in more depth: look at HSM from the point
   of view of object-oriented programming, work with state machines using educational
@@ -18,10 +18,10 @@ Our course consists of the following parts:
 - [Module 9](09-tournament.md) is about running programming competitions and tournaments
   with "Apiary Defence" and HSM.
 - [Module 10](10-final-assessment.md) lets you sum up the educational part of the
-  course—carry out an assessment that helps you understand whether you have really
+  course — carry out an assessment that helps you understand whether you have really
   mastered HSM.
 - [Module 11](11-autonomous-systems.md) continues the study of the state machine language
-  with a completely different example outside the game—programming a smart greenhouse.
+  with a completely different example outside the game — programming a smart greenhouse.
 - [Module 12](12-history.md) is about the history of autonomous systems, how the approach
   used in the course came about, and why it is important to study state machine programming
   today.
@@ -32,4 +32,4 @@ The modules contain lectures, demonstrations of the player's actions in the game
 Apiary Defence", and self-check tasks. Most modules end with a "Notes for the teacher"
 section. You can skip these sections, but such a look back at the material through the
 teacher's eyes helps you better see and understand what each module can teach and how best
-to organize this work in a club.
+ to organize this work in a club.
