@@ -21,7 +21,7 @@ programmer made a mistake while developing intelligent helper wasps. Because of 
 terrible cyber-insects appeared that ravage apiaries and steal the most valuable resource
 of the Berloga world — energy honey.
 
-"Apiary Defence" is a strategy game of the "tower defense" genre. The game has two modes:
+"Apiary Defence" is a strategy game in the tower defense genre. The game has two modes:
 preparation, in which you place the drones and program them, and the battle with the
 enemies, during which you can help the drones in some ways but can no longer change much of
 their logic.
