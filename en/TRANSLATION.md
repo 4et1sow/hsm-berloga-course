@@ -62,7 +62,7 @@ and ПНСТ 983-2024 (the index of English equivalents), as in the English vers
 - **Names.** The states, events and actions have the English names of `diagrams/*.graphml`
   and of the relabelled figures; the microwave and the smart greenhouse use the same names
   as the English `hsm-arduino-course`.
-- **Links.** Russian-language pages and videos are marked "(content in Russian)".
+- **Links.** Russian-language pages, videos and other external resources are marked with the italicized note *(content in Russian)* immediately after the link (or after the link text). Use Markdown italics: `*(content in Russian)*`.
 - **Spelling.** US English (except the proper name "Apiary Defence"); decimal point; SI units
   with a space.
 
