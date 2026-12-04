@@ -34,7 +34,7 @@ area and a weapon action area, and they can also use special abilities — activ
 or by the program.
 
 The basic tactical task of the game is to protect the apiary from enemy drones. This can be
-done by placing the drones correctly, managing their special abilities, and programming.
+done by placing the drones correctly, managing their special abilities, and programming them.
 Each drone already has a default program that lets it defend the apiary quite decently. As
 the levels go up, it becomes harder and harder to coordinate the drones manually. There are
 more enemies, they become more dangerous, and new tactics appear. At this point, the player
@@ -72,9 +72,9 @@ work. Let us see what this looks like with an example.
 
 ## Getting to know the programming interface
 After completing the "Tutorial" level, it is useful for the Tactician and the Programmer to
-share their conclusions. The Tactician can formulate the requirements for the correct work
-of the drones, and the Programmer can explain the logic of their work and the
-limitations that are important to take into account when creating programs.
+share their conclusions. The Tactician can formulate the requirements for proper functioning of the drones, 
+and the Programmer can explain the logic of their work and 
+the limitations that need to be taken into account when creating programs.
 
 This will allow them to swap places at the second stage — the Tactician gives way to the
 Programmer, who can program the first, most urgent improvements to the drone's work.
