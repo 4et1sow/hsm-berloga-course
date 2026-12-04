@@ -84,6 +84,8 @@ the drone to the enemies' close-range attacks. It does not have to stop, since t
 
 ![The card of the "Stapler" drone](images/apiary-stepler-card.jpg)
 
+*Labels:* **ДЕЙСТВИЕ** — weapon action area; **Степлер** — "Stapler"; **Программа: СТЕПЛЕР** — Program: STAPLER; **Форсаж** — Afterburner (removes the safe pressure limiter of the compressor and significantly increases the drone’s rate of fire); **cd:/** — programming button.
+
 Therefore, the first improvement of the drone can be a change to its program that lets the
 "Stapler" *retreat while attacking*.
 
