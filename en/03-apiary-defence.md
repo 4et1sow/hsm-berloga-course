@@ -4,9 +4,9 @@
 
 # 3. Getting to know "Apiary Defence"
 
-In this course, we will start learning state machine programming not in theory but in
-practice — in the game ["Berloga: Apiary Defence"](https://platform.kruzhok.org/apiary) *(content in
-Russian)*. The game runs on Android mobile phones and on computers with Windows or Linux.
+In this course, we begin learning state machine programming through practice rather than theory, 
+using the game ["Berloga: Apiary Defence"](https://platform.kruzhok.org/apiary) *(content in
+Russian)*. It is available on Android phones as well as on Windows and Linux computers.
 
 ## "Apiary Defence" — a game that teaches
 
