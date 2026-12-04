@@ -32,4 +32,4 @@ The modules contain lectures, demonstrations of the player's actions in the game
 Apiary Defence", and self-check tasks. Most modules end with a "Notes for the teacher"
 section. You can skip these sections, but such a look back at the material through the
 teacher's eyes helps you better see and understand what each module can teach and how best
- to organize this work in a club.
+to organize this work in a club.
