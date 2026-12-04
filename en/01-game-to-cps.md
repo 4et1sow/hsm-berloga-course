@@ -6,7 +6,7 @@
 
 This online course is about programming autonomous systems based on the video game
 [*"Apiary Defence"*](https://platform.kruzhok.org/apiary) (in Russian) of the
-[*Berloga*](https://platform.kruzhok.org) platform (in Russian)—but not only on it. The
+[*Berloga*](https://platform.kruzhok.org) platform (in Russian) — but not only on it. The
 course lets you take the very first steps in programming and, by the end, get to working
 with cyber-physical systems. Our special approach to teaching programming is built on three
 principles:
@@ -28,11 +28,11 @@ principles:
 Programming is a part of *control*. People do not usually talk about it, but it is essential
 to our approach. Today's children and teenagers have little interaction with the physical
 world and, even more so, have no experience of controlling *physical* systems. Inside the
-four walls of a city apartment, they usually control only digital devices—this is the
+four walls of a city apartment, they usually control only digital devices — this is the
 *virtual* world that is available to them and that is their space of freedom.
 
-Future programmers and engineers—the professionals who will use technology to change the
-world—must learn to control more complex systems, not only digital but also physical ones,
+Future programmers and engineers — the professionals who will use technology to change the
+world — must learn to control more complex systems, not only digital but also physical ones,
 and to create such systems. In this course we talk about *cyber-physical systems*, which
 bring together the digital world, the physical world, and human activity.
 
@@ -44,7 +44,7 @@ connected:
 1.  Any control is connected with human activity or with a physical process happening in
     reality. In today's world we often use *digital control systems* for this. For example,
     in a smart greenhouse the control system turns pumps and fans on and off.
-2.  To control a process or an object, we analyze it and build its model—we *model* it,
+2.  To control a process or an object, we analyze it and build its model — we *model* it,
     that is, we pick out the parameters that really matter. In a smart greenhouse we do not
     control the genetic makeup of our plant or the bacteria in the soil, but we can change
     the soil moisture by watering it and influence the lighting and ventilation of the
@@ -77,7 +77,7 @@ best-known one.
 The next step in the control revolution was the appearance, in the middle of the 20th
 century, of the *computer* with the von Neumann architecture, which is still with us today.
 Such a computer is controlled by a *program*, and this made it possible to move from a
-specific control system to a universal control machine—a machine that can control any
+specific control system to a universal control machine — a machine that can control any
 machine.
 
 ![Artificial intelligence, machine learning, neural networks, and deep
@@ -111,7 +111,7 @@ chaotic processes.
 robot](images/virtual-and-real-robot.png)
 
 Today's engineers and programmers work not only with real objects, such as a robot, but
-also with their virtual representations—digital models of such robots and systems. This
+also with their virtual representations — digital models of such robots and systems. This
 makes it possible to understand how robots can act and to teach them to work first in the
 virtual world and then transfer them into reality. For this, it is very important for
 engineers to form *ideal representations* of how these systems work and which parameters of
@@ -126,12 +126,12 @@ internet.
 
 ![A cyber-physical system for growing plants](images/greenhouse-cps.png)
 
-Let us take the task of growing plants as an example—in a greenhouse or on a windowsill at
+Let us take the task of growing plants as an example — in a greenhouse or on a windowsill at
 home. Such a cyber-physical system can be built from uniform autonomous modules that are
 configured differently depending on the task and perform the necessary functions in the
-system—measuring the parameters of the environment, controlling pumps, and so on.
+system — measuring the parameters of the environment, controlling pumps, and so on.
 
-The developer will build the system based on a *model of the crop*—which parameters of the
+The developer will build the system based on a *model of the crop* — which parameters of the
 plant really matter for growing it. The engineer creating the system will also rely on a
 certain *ontology*, a view of the world. Depending on the chosen model and the ontology
 behind it, engineers and programmers will create very different control systems. In
@@ -146,8 +146,8 @@ control systems:
     and attracting natural pest fighters such as birds. The quality of such a system is
     harder to judge: it requires an assessment of many factors related to sustainability.
 
-In this course we will switch between three positions—*research engineer, control
-engineer*, and *development engineer*—which let us recreate the complex picture of a real
+In this course we will switch between three positions — *research engineer, control
+engineer*, and *development engineer* — which let us recreate the complex picture of a real
 situation, implement the model in a control device, program it, and evaluate the results of
 its work.
 
