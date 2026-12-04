@@ -5,18 +5,18 @@
 # 3. Getting to know "Apiary Defence"
 
 In this course, we will start learning state machine programming not in theory but in
-practice — in the game ["Berloga: Apiary Defence"](https://platform.kruzhok.org/apiary) (content in
-Russian). The game runs on Android mobile phones and on computers with Windows or Linux.
+practice — in the game ["Berloga: Apiary Defence"](https://platform.kruzhok.org/apiary) *(content in
+Russian)*. The game runs on Android mobile phones and on computers with Windows or Linux.
 
 ## "Apiary Defence" — a game that teaches
 
-![The "Apiary Defence" backstory comic, part 1 (content in
-Russian)](images/apiary-comics-1.jpg)![The "Apiary Defence" backstory comic, part 2 (content in
-Russian)](images/apiary-comics-2.jpg)
+![The "Apiary Defence" backstory comic, part 1 *(content in
+Russian)*](images/apiary-comics-1.jpg)![The "Apiary Defence" backstory comic, part 2 *(content in
+Russian)*](images/apiary-comics-2.jpg)
 
 The game takes place in the world of Berloga, a civilization of intelligent bears from the
 future. According to the backstory comic
-["Cyber-Apiary"](https://platform.kruzhok.org/comics) (content in Russian), one day a bear
+["Cyber-Apiary"](https://platform.kruzhok.org/comics) *(content in Russian)*, one day a bear
 programmer made a mistake while developing intelligent helper wasps. Because of it,
 terrible cyber-insects appeared that ravage apiaries and steal the most valuable resource
 of the Berloga world — energy honey.
