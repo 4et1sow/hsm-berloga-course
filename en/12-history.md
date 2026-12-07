@@ -29,9 +29,9 @@ to the fore: they were able to assemble huge systems of thousands of people and 
 enterprises. This is how the space and nuclear projects came about, and the symbol of this
 era is rightly Sergei Korolev, the chief designer of the Soviet space program.
 
-At the end of the 20th century, together with the digital revolution, we saw the era of
-*start-up founders* — inventors of a new wave who created virtual universes and changed the
-way people live by relying on new digital technologies.
+At the end of the 20th century, together with the digital revolution, the era of start-up founders began — 
+inventors of a new wave who created virtual universes and changed the way people live by 
+relying on new digital technologies.
 
 And who now, in the first half of the 21st century, embodies the engineer best suited to
 the times? Who can change the world in the new conditions by relying on new technologies?
@@ -93,7 +93,7 @@ The main element of the telegraph and of telephone exchanges — the relay, whic
 states under the action of an electromagnetic field — became the unit of the new digital
 civilization, its basic logic element. Relays and the systems built on them became
 full-fledged autonomous operators: they gradually replaced switchboard operators and then
-became the basis of complex control systems — from industrial automation to the first
+became the basis of complex control systems, from industrial automation to the first
 computers of World War II.
 
 ![Vacuum tubes](images/vacuum-tubes.jpg)
