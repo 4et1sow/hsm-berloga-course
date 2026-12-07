@@ -32,7 +32,7 @@ We use a digital control system, so any measured physical quantity must be conve
 a *digital value*: binary (0 or 1), integer, or fractional with a certain precision. "Day or
 night" is a *binary* parameter, while the light level is a *continuous* quantity, so the
 control system must react when the quantity reaches a given threshold. For example, when
-the light level drops to 30 % of the norm, we will consider that evening has come, and the
+the light level drops to 30 % of the norm, we will consider that it is evening, and the
 system must switch to the night mode. Conversely, when the value exceeds the threshold of
 30 % of the norm, the system must switch to the day mode. This is how the system developer
 *models* reality inside the control program.
