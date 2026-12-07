@@ -45,7 +45,7 @@ single out the key stages of solving the problem:
 1.  Find the friendly drones
 2.  Count the drones
 3.  Learn to avoid repeats — do not count a single drone twice
-4.  Decide that the whole field has been explored
+4.  Determine that the entire field has been explored
 5.  Blink the LED as many times as the number of drones found
 
 We suggest that you try to write each of these programs separately, and only after that
@@ -60,15 +60,14 @@ put together and test the complete solution.
 
 ### Solution walkthrough for auxiliary problem 2: marking allies
 
-This problem requires not only finding all the allied drones but also making sure that we
-mark each of them only once.
+This problem requires not only finding all the friendly drones, but also marking each of them only once.
 
 ![The counting program (method 1)](images/autobortnik-marking-1.png)
 ![The counting program (method 2)](images/autobortnik-marking-2.png)
 ![The "Stapler" program for method 2](images/stepler-run-away.png)
 
 There are two fundamentally different approaches to this problem. The first approach
-involves dealing a little damage to the friendly drones, so that afterwards we search only
+involves dealing a little damage to the friendly drones, so afterwards we search only
 for those that have not been damaged yet. With this method, do not forget to repair all the
 friendly drones after counting.
 
@@ -81,9 +80,8 @@ to a far part of the map so that it is not counted again.
 ![Solution method 1](images/sample-final-1.png)
 ![Solution method 2](images/sample-final-2.png)
 
-The solution of the complex problem is put together from all the subproblems: searching for
-and repairing the allied drones, marking and counting them, and then blinking the LED the
-required number of times.
+The solution to the complex problem is assembled from all the subproblems: finding and repairing 
+the allied drones, marking and counting them, and then blinking the LED the required number of times.
 
 Did everything work out? We suggest that you do not leave this problem right away but test
 the program: try placing the "Stapler" and "Autoborder" drones on the field in different
