@@ -111,10 +111,7 @@ states.
 Now that we have sorted out the theory, let us try to solve a problem.
 
 ### Problem
-> Continue the greenhouse operation in time: if the weather stays the same, what will
-> happen to the greenhouse after the first 24 hours? Answer the question: will the water
-> in the tank run out within 60 hours of operation? If so, at what time will the red
-> indicator showing that the tank is out of water light up?
+> Assuming the weather stays the same, continue the greenhouse operation beyond the first 24 hours. What will happen to the greenhouse? Will the water in the tank run out within 60 hours of operation? If so, at what time will the red indicator showing that the tank is out of water light up?
 
 This module is the most difficult one in terms of theory: in it we not only dealt with a
 real example of a control system with a state machine but also distinguished continuous and
