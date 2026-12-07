@@ -118,13 +118,15 @@ own or as an additional condition for the resource-saving task:
 
 ### 3. Preparation
 
-First of all, open registration for participants or teams. You can use the [*"Talent" platform*](https://talent.kruzhok.org/) *(content in Russian)* of the NTI Circle
-Movement (the network of technical clubs of the National Technology Initiative, NTI). This gives you automatic analytics and the ability to generate certificates for participants
+First of all, open a registration form for participants or teams. You can use 
+the [*"Talent" platform*](https://talent.kruzhok.org/) *(content in Russian)* of the NTI Circle Movement 
+(the network of technical clubs of the National Technology Initiative, NTI). 
+This gives you automatic analytics and the ability to generate certificates for participants
 and winners, which may later bring the participants extra points for individual
 achievements when they apply to university (Russian universities add such points to the
 admission score).
 
-You need to choose a suitable room and equipment for the tournament. The room must meet
+You need to arrange a suitable room and equipment for the tournament. The room must meet
 the requirements of the rules. "Apiary Defence" can be run on desktop computers, tablets,
 or mobile phones. Install the latest available version of the game at the participants'
 workstations (the desktop version can be downloaded from the [*website with materials about
@@ -149,16 +151,17 @@ competition.
 A tournament can be not just a bright event at your school or club, but also a tool in the
 teacher's hands. Let us look at the two main ways of using a tournament in teaching.
 
-The first way is for students to discover the limits of their knowledge through the tournament. During the tournament, students notice how far their solutions fall behind the
+The first way is for students to discover the limits of their knowledge through the tournament. 
+During the tournament, students notice how far their solutions fall behind the
 others or, on the contrary, get ahead of them. In this case it is very important to review
 the best solutions after the tournament. The winning participants or teams should present
-their solutions to the whole class in detail: which approaches and algorithms they used,
+their solutions to the whole group in detail: which approaches and algorithms they used,
 how they shared the roles in the team, and so on.
 
 The second way is to use the tournament as an assessment tool. By analyzing the tournament
 results and the programs the participants created, the teacher can find out how well the
 participants have mastered programming, as well as special patterns typical of this
-particular club. Examples of such patterns: whether or not the students name their states,
+particular club. For example, whether or not the students name their states,
 which modules they use most often, how well they know the system of drone modules at all,
 how original the participants' programs are and how much they differ from the default
 programs. Finally, the teacher can get objective statistics about the course of the
