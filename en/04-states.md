@@ -63,7 +63,7 @@ off, and in the `Hot` state, the window must be opened fully and the fan turned 
 same way, the greenhouse controller changes the child states at night, based on the
 moisture level readings.
 
-Recall that while in a *child* state, the state machine also remains in the *parent* state.
+Recall that while the state machine is in a *child* state, it also remains in the *parent* state.
 Therefore, the sequence of the greenhouse controller's states may look something like this:
 
 > `Day::Moderate` → `Day::Hot` → `Day::Moderate` → `Day::Hot` → `Day::Moderate` →
