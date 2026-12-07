@@ -28,7 +28,7 @@ Such transitions are called *external*: the event on them leads to a change of s
 state machine. When the `Scaner` module (*Сканер*) detects a target, the drone goes from
 the `Scan` state to the `Combat::Approach` state. A state cannot have two identical outgoing
 transitions with the same event and no mutually exclusive conditions; otherwise the
-behavior of the state machine is undefined—it is unclear which of them will fire.
+behavior of the state machine is undefined — it is unclear which of them will fire.
 Transitions can have *guard conditions*; they are written in square brackets after the
 event symbol and will be discussed later. Note that transitions whose arrow returns to the
 same state they come from are external too.
@@ -41,7 +41,7 @@ without changing the current state.
 Imagine riding a bicycle. As you ride, you have to keep correcting your position and
 course: leaning to the right and to the left to keep your balance. We could make child
 states and switch between them, but it is much more concise to implement this behavior
-without changing states—with internal transitions triggered by events and the handling of
+without changing states — with internal transitions triggered by events and the handling of
 these events. This way, one state, `Keep balance`, can describe a complex behavior.
 
 In a diagram, internal transitions are drawn as an event and the corresponding commands
@@ -143,7 +143,7 @@ distance traveled, and so on).
 
 ## Notes for the teacher
 
-In this module, we got to know the second fundamental element of state machines—the event.
+In this module, we got to know the second fundamental element of state machines — the event.
 It allows you to create complete state machine diagrams. But state machine programming
 differs from the familiar *imperative* programming found in block-based programming and in
 many text-based programming languages. It is very important to see this difference. Let's
@@ -182,7 +182,7 @@ state machine diagram for greenhouse control and the corresponding flowchart.
 ![The greenhouse control flowchart](images/greenhouse-flowchart.png)
 
 In a flowchart, the actions are described one after another; the logic is controlled by
-conditions, which set up branches, and loops, which repeat the execution—the logic of the
+conditions, which set up branches, and loops, which repeat the execution — the logic of the
 program is defined by the very sequence of commands. The transitions in a flowchart carry no
 meaning of their own; they only show the order of the command blocks. The blocks themselves
 have no names; only their content matters. A flowchart is always being executed: you have
