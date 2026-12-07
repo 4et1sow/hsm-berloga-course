@@ -18,7 +18,7 @@ inside the team and creates an environment for growth: working at a shared devic
 participants have to agree on different hypotheses and versions, draw diagrams, and come
 to common decisions.
 
-A tournament involves solving a common task or challenge, equal conditions for all
+A tournament involves a common task or challenge, equal conditions for all
 participants, and transparent criteria for choosing the winners. "Apiary Defence" itself
 does a good job of giving everyone the same starting conditions. You only need to prepare
 the environment and delete all previously created programs, so that the participants create
@@ -38,7 +38,8 @@ building new drones and replacing losses.
 
 ![Energy honey and base integrity in the game interface](images/apiary-wave-honey.png)
 
-*Labels:* **Волна 1/15** — Wave 1/15; **Врагов 12** — Enemies: 12; **+30** — +30 energy honey; **10** (cross) — base integrity (health): 10; **100** (honeycomb) — energy honey: 100.
+*Labels:* **Волна 1/15** — Wave 1/15; **Врагов 12** — Enemies: 12; **+30** — +30 energy honey; **10** (cross) — base integrity (health): 10; 
+**100** (honeycomb) — energy honey: 100.
 
 *How do you choose the winners for such a task?* The available energy honey is shown in the
 upper left corner of the game interface, below the base integrity ("health") value. The
