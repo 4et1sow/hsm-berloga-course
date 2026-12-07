@@ -6,8 +6,7 @@
 
 ## Lesson description
 
-This script of a 90-minute lesson for school students in grades 5–8 helps them build a first understanding 
-of autonomous control in practice. The students learn the basics of
+This script of a 90-minute lesson for school students in grades 5–8 helps them build a first understanding of autonomous control in practice. The students learn the basics of
 event-driven programming through the video game "Berloga: Apiary Defence", where they
 have to help the bears defend themselves against cyber-insects.
 
@@ -58,8 +57,7 @@ To run the lesson, you need:
 
 ### Stage 0. Preparation (10 min)
 
-Before the students arrive, start the video game "Berloga: Apiary Defence" (english localization is available) 
-on every computer and leave it on the character selection menu.
+Before the students arrive, start the video game "Berloga: Apiary Defence" (English localization is available) on every computer and leave it on the character selection menu.
 
 ![The start screen of "Apiary Defence": the character selection
 menu](images/apiary-start-menu.jpg)
