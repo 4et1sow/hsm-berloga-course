@@ -175,27 +175,27 @@ To sum up this historical journey, let us look at the tasks and problems that a 
 engineer solves. This is no longer just the automation of a single physical process but
 so-called *wicked problems* — problems that are hard even to formulate.
 
-Let us outline the main features of wicked problems, the situations engineers have to face:
+Let us outline the main features of wicked problems, the situations engineers have to face.
 
-- *Consensus on the solution is hard to reach* — we live in a world with many different
+- *Consensus on the solution is hard to reach*. We live in a world with many different
   positions (professional, political, and others), between which it is hard to reach a
   consensus. For example, food delivery makes life better for some people but is ruinous
   for traditional retail.
 
-- *Involves value conflicts between the participants* — people in the world have different
+- *Involves value conflicts between the participants*. People in the world have different
   values connected with religion, family, way of life, and vision of the future. When
   creating a new solution, it is important to understand that it may lead to a conflict of
   values. Thus, the values of the consumer society embodied in many modern services and
   technologies conflict with religious values.
 
-- *A high level of uncertainty and ambiguity* — the growth of the population and of
+- *A high level of uncertainty and ambiguity*. The growth of the population and of
   connectivity and the increasing complexity of technical systems make the world ever more
   complex and unpredictable. An engineer cannot be sure that all the operating conditions
   of a system will stay the same in the future, which means a high level of uncertainty in
   the system's work. For example, the COVID-19 pandemic, whose effect no one could have
   foreseen, disrupted all the usual social processes.
 
-- *Includes many dependent and independent parameters* — developing systems requires
+- *Includes many dependent and independent parameters*. Developing systems requires
   combining parameters from many areas: economics, ecology, usability, technological
   feasibility, and so on. Some of these parameters are linked in complex ways, and some are
   independent of each other. It becomes important for the engineer to find the right
@@ -204,14 +204,14 @@ Let us outline the main features of wicked problems, the situations engineers ha
   environment cleaner, but they cannot solve the general problem of city road networks
   overloaded with private cars.
 
-- *Has no quick and universal solution* — the days are gone when science and engineering
-  gave unconditionally effective answers to the questions asked. Today more and more
+- *Has no quick and universal solution*. The days when science and engineering
+  gave unconditionally effective answers to the questions asked are gone. Today more and more
   technical solutions draw well-deserved criticism from society. From the technical point
-  of view, too, it is impossible to work out common standards for all use cases. Instead
+  of view, it is impossible to work out common standards for all use cases. Instead
   of universal solutions, modern engineers lean towards construction kits and customizable
   solutions that can be modified when the task changes.
 
-- *May last for a long time, change while it is being solved, and reappear* — the time it
+- *May last for a long time, change while it is being solved, and reappear*. The time it
   takes to develop and introduce a system can be comparable to the pace of the changes
   around it, so the developer can no longer rely on a stable picture of the surrounding
   world during design. This is most visible in agriculture, which also became a field of
@@ -220,8 +220,8 @@ Let us outline the main features of wicked problems, the situations engineers ha
   turn leads to new problems (for example, diseases of monocultures or soil depletion)
   that require modifying the existing solutions or creating new ones.
 
-- *Requires the system to keep learning and adapting while it works* — not only the users
-  of systems but also the intelligent systems themselves must keep learning as they work
+- *Requires the system to keep learning and adapting while it works*. Not only the users
+  of systems but also the intelligent systems themselves have to keep learning as they work
   and adapt to the changing world in which they are to work for a long time. In the near
   future, the number of spacecraft and the amount of space debris in Earth orbit will
   reach such a level that spacecraft will have to learn to choose their routes and orbits
