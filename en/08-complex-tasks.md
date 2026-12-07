@@ -85,7 +85,7 @@ the allied drones, marking and counting them, and then blinking the LED the requ
 
 Did everything work out? We suggest that you do not leave this problem right away but test
 the program: try placing the "Stapler" and "Autoborder" drones on the field in different
-ways, including at distances greater than the detection range of the `Scaner` module
+ways, including cases where the distance is greater than the detection range of the `Scaner` module
 (*Сканер*) of the "Autoborder". Another interesting test is to use very few "Staplers" (one
 or even none) and very many — dozens.
 
@@ -94,14 +94,14 @@ congratulations, you have solved this difficult problem!
 
 ## Notes for the teacher
 
-In this module, we met the most difficult problem of our course. Its difficulty also lies in
-the fact that it is complex, that is, it touches on many different areas of programming that
-we worked with in the previous modules of the course.
+In this module, we encountered the most difficult problem of the course. 
+What makes it especially challenging is that it is complex: it draws on many different areas 
+of programming that we covered in the previous modules.
 
-Pay attention to the way this problem was solved. We took a deliberately difficult problem
-but did not reveal its solution right away; instead, we moved forward step by step,
-introducing and solving additional, simpler problems. We have already used this technique in
-our course; it is called the *problem-based form of organizing* learning. Unlike the
+Notice the way this problem was solved. We took a deliberately difficult problem
+but did not reveal its solution right away. Instead, we moved forward step by step,
+introducing and solving additional, less complex problems. We have already used this technique in
+our course before — it is called the *problem-based form of organizing* learning. Unlike the
 information-and-knowledge approach, in which the teacher simply tells the students more and
 more complex content step by step and checks how well they have learned it, the
 problem-based form assumes that the students solve a sequence of problems on their own. And
@@ -118,7 +118,7 @@ could be using the drone programming techniques the students have already worked
 new enemies placed on the field.
 
 The teacher's next step is more interesting: to give a task that is worded in a similar way,
-or in terms of the familiar problems, but such that the methods of working the students
+or in terms of the familiar problems. But such ones that the methods of working the students
 already have are not enough to solve it. This provokes a situation of failure: acting out of
 habit, the students cannot solve it.
 
