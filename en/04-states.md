@@ -128,7 +128,7 @@ Controlling drones is connected with their actions in the game. A programmer nee
 and keep this connection between the ideal representation of a state and its embodiment in
 the drone's actions in the game.
 
-How does an ideal representation arise? In programming languages, the simplest way of
+How does an ideal representation emerge? In programming languages, the simplest way of
 *modeling* reality is choosing the name of a variable or a function. It establishes a
 relation between an element of the program and the expected actions of the program with
 respect to the real world that the program affects. Thus, a variable holds ideal
@@ -137,7 +137,7 @@ same when we name the states in a state machine.
 
 To give a state a name, you need to imagine the whole work of the drone, its "life cycle"
 in the real or virtual world, the *process of controlling* the drone, and then to single
-out some meaningful part of it. This part will become a named state. Different grounds can
+out some meaningful part of it. This part will become a named state. Different bases can
 be used for singling out states, for example:
 
 - a state is an internal quality of the drone (`hit`, `repaired`, etc.);
@@ -145,22 +145,22 @@ be used for singling out states, for example:
 - a state is the drone's orientation toward something in the future (`waiting`, `ready`);
 - and others.
 
-Whatever approach we choose, we, as programmers, must be sure that when the drone's state
+Whatever approach is chosen, we, as programmers, must be sure that when the drone's state
 machine is in a particular state, the drone is in this *mode of operation* and does exactly
 what is expected of it at that moment. The game "Berloga: Apiary Defence" lets you
-constantly switch between the virtual world with the acting drones and the program, thus
+regularly switch between the virtual world with the acting drones and the program, thus
 seeing this connection or creating it — in fact, going many times through the cycle we
 talked about in [the first module](01-game-to-cps.md): control → modeling → programming →
 control → …
 
-How can students be brought to such work with the ideal? This requires separating three
-modes of joint work of a group of students (individually or in teams):
+How can we help students reach this kind of work with ideal representations?
+This requires separating three modes of joint work of a group of students (individually or in teams):
 
-1.  programming and control — creating programs and verifying them in the virtual world
+1.  Programming and control — creating programs and verifying them in the virtual world
     (working at the computer, in the game);
-2.  schematization — thinking things over and internal discussions in the case of teamwork,
+2.  Schematization — thinking things over and internal discussions in the case of teamwork,
     recording the results in drawn schemes (working with drawings and schemes);
-3.  discussing versions — comparing the schemes of different participants, finding the
+3.  Discussing versions — comparing the schemes of different participants, finding the
     differences, and generalizing (joint work with a common board and communication space).
 
 The teacher must maintain each of these modes of work. In programming, the teacher needs to
