@@ -44,7 +44,7 @@ single out the key stages of solving the problem:
 
 1.  Find the friendly drones
 2.  Count the drones
-3.  Learn to avoid repeats—do not count a drone twice
+3.  Learn to avoid repeats — do not count a drone twice
 4.  Decide that the whole field has been explored
 5.  Blink the LED as many times as the number of drones found
 
@@ -89,7 +89,7 @@ Did everything work out? We suggest that you do not leave this problem right awa
 the program: try placing the "Stapler" and "Autoborder" drones on the field in different
 ways, including at distances greater than the detection range of the `Scaner` module
 (*Сканер*) of the "Autoborder". Another interesting test is to use very few "Staplers" (one
-or even none) and very many—dozens.
+or even none) and very many — dozens.
 
 If your program (perhaps with some additions) works under all initial conditions,
 congratulations, you have solved this difficult problem!
@@ -136,8 +136,8 @@ problems that they are able to solve and that will help them solve the main one.
 In this module we tried to follow this path: we formulated several auxiliary problems which,
 once we had put the whole solution together, helped us solve the main problem.
 
-In the problem-based form of organizing the learning process, the students—on their own,
-though with the teacher's support—arrive at forming a new method, which they can then
+In the problem-based form of organizing the learning process, the students — on their own,
+though with the teacher's support — arrive at forming a new method, which they can then
 transfer to other material themselves. For this, during the final reflection (position 2 in
 the scheme), they need to compare the original and the new method of working, in our case,
 of programming and control using state machines.
