@@ -4,10 +4,10 @@
 
 # 13. The HSM learning ecosystem
 
-In this course we have studied in detail only one of the tools for extended hierarchical
+In this course we have studied in detail only one way of working with extended hierarchical
 state machine programming (HSM): the game [*"Berloga: Apiary
-Defence"*](https://platform.kruzhok.org/apiary) *(content in Russian)*. But it is far from the only
-tool: HSM is used not only in games but also in real engineering, and this is what we will
+Defence"*](https://platform.kruzhok.org/apiary) *(content in Russian)*. But this is far from the only
+application — HSM is used not only in games but also in real engineering, and that is what we will
 talk about in this module of the course.
 
 ## The Berloga National Cyber-Physical Platform
