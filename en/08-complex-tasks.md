@@ -24,16 +24,16 @@ difficult enemies and testing your best programs on them.
 
 The "Polygon" is also good for solving difficult programming problems without annoying
 enemies distracting you. This is exactly what we are going to do. Let us look at the
-following difficult problem, which we suggest solving on the "Polygon":
+following difficult problem, which we suggest solving on the "Polygon".
 
 ### Problem
 
 > Place several "Staplers" and one "Autoborder" on the field at random. Then create a
-> program in which the "Autoborder" counts all the "Staplers" and then blinks its LED as many
+> program in which the "Autoborder" counts all "Staplers" and then blinks its LED as many
 > times as there are "Staplers" on the field. Keep in mind that when the program ends, all
 > the "Staplers" must remain on the field with full health.
 
-Try to solve this problem on your own. We have already met the separate elements of the
+Try to solve this problem on your own. We have already learned the separate elements of the
 drone program it needs: movement, the timer, the LED, target search, and so on. But here
 these elements have to be used together, united by a common logic. You can discuss
 hypotheses about how this problem can be solved in principle and what has to be done for it.
@@ -44,7 +44,7 @@ single out the key stages of solving the problem:
 
 1.  Find the friendly drones
 2.  Count the drones
-3.  Learn to avoid repeats — do not count a drone twice
+3.  Learn to avoid repeats — do not count a single drone twice
 4.  Decide that the whole field has been explored
 5.  Blink the LED as many times as the number of drones found
 
