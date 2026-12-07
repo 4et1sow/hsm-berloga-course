@@ -38,6 +38,8 @@ building new drones and replacing losses.
 
 ![Energy honey and base integrity in the game interface](images/apiary-wave-honey.png)
 
+*Labels:* **Волна 1/15** — Wave 1/15; **Врагов 12** — Enemies: 12; **+30** — +30 energy honey; **10** (cross) — base integrity (health): 10; **100** (honeycomb) — energy honey: 100.
+
 *How do you choose the winners for such a task?* The available energy honey is shown in the
 upper left corner of the game interface, below the base integrity ("health") value. The
 simplest way is to *compare the energy honey at the start of the very last wave of the
