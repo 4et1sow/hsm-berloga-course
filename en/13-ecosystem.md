@@ -89,7 +89,7 @@ future might work and reconstruct the cyber-physical system that controls it.
 ## Becoming a cyber-physics club
 
 To go deeper into programming cyber-physical systems and HSM, you can start a cyber-physics
-club; this takes [*a number of organizational steps*](https://platform.kruzhok.org/platform) *(content in Russian)*.
+club — this takes [*a number of organizational steps*](https://platform.kruzhok.org/platform) *(content in Russian)*.
 
 The first step is choosing the educational program that the club's work will be based on.
 You can take a ready-made program of 72/144 academic hours (an academic hour is 45 minutes)
@@ -102,8 +102,7 @@ presented in the [*section for teachers*](https://platform.kruzhok.org/pedagogam
 As the next step, you can join the teaching support chat. The community holds meetings,
 discusses learning materials and methodological questions of teaching HSM, and runs
 research, professional development courses, hands-on workshops for teachers, and contests
-of lesson scenarios. To join, e-mail us at
-[*platform@kruzhok.org*](mailto:platform@kruzhok.org).
+of lesson scenarios. To join, e-mail us at [*platform@kruzhok.org*](mailto:platform@kruzhok.org).
 
 You can draw up a yearly calendar for the club and join events on programming in Berloga:
 programming tournaments, online challenges, testing of new games such as "Apiary Defence:
