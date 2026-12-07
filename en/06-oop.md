@@ -7,7 +7,7 @@
 This module is devoted to *object-oriented programming*: we will see that controlling the
 actions of the drones in the game "Apiary Defence" relies on exactly this approach to
 modeling and programming. Before we move on to the objects in a program, let's look at the
-third key element of state machines—*actions*.
+third key element of state machines — *actions*.
 
 ## What is an action?
 
@@ -27,8 +27,8 @@ Defence", entering the `Scan` state calls the command with an argument
 run when the current state is replaced by another one because an event has occurred. An
 entry or exit action can consist of several commands executed one after another. Note that
 in state machine diagrams, entry ![entry](images/icon-entry.png) and exit
-![exit](images/icon-exit.png)—in the game, `General.Entry` (*Общие.Вход*) and
-`General.Exit` (*Общие.Выход*)—are not events but special technical notations that let you
+![exit](images/icon-exit.png) — in the game, `General.Entry` (*Общие.Вход*) and
+`General.Exit` (*Общие.Выход*) — are not events but special technical notations that let you
 perform actions when states change.
 
 ![State machine diagram of the microwave with a grill](diagrams/6/microwave.svg)
@@ -102,7 +102,7 @@ can think of a drone as a complex engineering device made up of subsystems, for 
 weapon control subsystem or a navigation subsystem.
 
 This decomposition can go further, because the subsystems themselves can also consist of
-objects—instruments. For example, the subsystem responsible for the drone's orientation in
+objects — instruments. For example, the subsystem responsible for the drone's orientation in
 space and its movement can be arranged as in the figure:
 
 ![The drone's devices for orientation and movement](images/drone-devices.png)
