@@ -40,8 +40,7 @@ To run the lesson, you need:
     - operating system: Windows or Linux
 
 2.  The video game "Berloga: Apiary Defence" installed on the computer. You can download the
-    game at [https://platform.kruzhok.org/apiary](https://platform.kruzhok.org/apiary) (in
-    Russian)
+    game at [https://platform.kruzhok.org/apiary](https://platform.kruzhok.org/apiary) *(content in Russian)*
 
 3.  A personal computer for the teacher and a projector
 
@@ -108,7 +107,7 @@ Here is the game screen:
   the upper left corner: the amount of energy honey we have and the health. If the
   apiary's health drops to zero, we can no longer resist the cyber-insects, and we lose.
 - The apiary is defended by **units**, which are agricultural machines. Each has its own
-  name (from bottom to top)—"Autoborder", "Stapler", "Smoker", and "Generator"—and its own
+  name (from bottom to top) — "Autoborder", "Stapler", "Smoker", and "Generator" — and its own
   features.
 - In the upper right corner there are buttons that help you control the game: you can
   **start**, **restart**, and **speed up** the wave, and also exit to the menu.
@@ -183,7 +182,7 @@ of commands).
 
 ### Stage 3. "The Programmer's era" (25 min)
 
-Now let's try to bring one of our improvements to life—namely, retreating from the enemy
+Now let's try to bring one of our improvements to life — namely, retreating from the enemy
 while still firing.
 
 *[Slide 8]*
@@ -307,15 +306,14 @@ For the final reflection, the teacher can ask the following questions:
 
 Other recommended materials for a deeper dive:
 
-- Programming in Berloga—<https://platform.kruzhok.org/programming> (in Russian)
+- Programming in Berloga — <https://platform.kruzhok.org/programming> *(content in Russian)*
 - Online course "Programming autonomous systems using the game 'Berloga: Apiary
-  Defence'"—<https://www.lektorium.tv/programmirovanie-avtonomnyh-sistem> (in Russian)
+  Defence'" — <https://www.lektorium.tv/programmirovanie-avtonomnyh-sistem> *(content in Russian)*
 
 ## Materials for participants
 
 Additional materials:
 
-- The comic "Cyber-Apiary"—<https://platform.kruzhok.org/comics> (in Russian). You can
+- The comic "Cyber-Apiary" — <https://platform.kruzhok.org/comics> *(content in Russian)*. You can
   print it and hand it out to the students during the lesson.
-- A guide to programming in "Apiary Defence"—<https://disk.yandex.ru/i/0wbqD1ulqyujCA> (in
-  Russian). You can print it and hand it out to the students after the lesson.
+- A guide to programming in "Apiary Defence" — <https://disk.yandex.ru/i/0wbqD1ulqyujCA> *(content in Russian)*. You can print it and hand it out to the students after the lesson.
