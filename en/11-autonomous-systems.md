@@ -11,7 +11,7 @@ grows a single crop, for example tomatoes, without constant human involvement.
 ## Autonomous systems outside the game
 
 A smart greenhouse is run by a controller that, following its program, opens the windows,
-switches on the fans, waters the soil — and does all this depending on the *measured
+switches on the fans, waters the soil. And it does all this depending on the *measured
 parameters* of the environment (whether it is day or night, what the temperature and
 humidity are, and so on). For this, the controller must be programmed so that it takes into
 account how the real world affects our system.
@@ -22,15 +22,15 @@ There are a great many objects and processes in the world that we as engineers m
 not take into account. For example, the Sun gives light, heat, and ultraviolet radiation,
 it is linked to magnetic storms, and so on. For our system to work, a single parameter of
 the Sun is enough — the light level. We will use this parameter to determine the time of
-day — whether it is day or night — and to program the corresponding day and night operation
+day, whether it is day or night, and to program the corresponding day and night operation
 of the system.
 
 ![A real-world phenomenon, the significant parameter, and decision
 making](images/phenomenon-parameter-decision.png)
 
 We use a digital control system, so any measured physical quantity must be converted into
-a *digital value*: binary (0 or 1), integer, or fractional with a certain precision. Day or
-night is a *binary* parameter, while the light level is a *continuous* quantity, so the
+a *digital value*: binary (0 or 1), integer, or fractional with a certain precision. "Day or
+night" is a *binary* parameter, while the light level is a *continuous* quantity, so the
 control system must react when the quantity reaches a given threshold. For example, when
 the light level drops to 30 % of the norm, we will consider that evening has come, and the
 system must switch to the night mode. Conversely, when the value exceeds the threshold of
