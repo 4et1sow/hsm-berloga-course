@@ -124,7 +124,7 @@ us today.
 ![Stafford Beer (1926–2002)](images/stafford-beer.png)
 
 The mass spread of digital control gave rise to a new approach to working with knowledge.
-*Cybernetics* emerged as the science of control, of creating and modeling complex systems.
+*Cybernetics* emerged as the science of control — of creating and modeling complex systems.
 Stafford Beer, one of the classics of British cybernetics, known for Cybersyn, a unique
 project of cybernetic government management, and for a number of books on the cybernetic
 management of enterprises, believed that the most important thing in autonomous control is
