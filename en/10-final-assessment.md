@@ -19,7 +19,7 @@ drone (for example, the "Ant") and describe its logic as a state machine diagram
 
 You need to draw the state machine diagram that controls the enemy drone. We suggest using
 the same modules that you use when programming your own drones. After all, [Pasha Burov
-created the cyber-insects](https://vk.ru/album-222900451_299486021) (in Russian) from
+created the cyber-insects](https://vk.ru/album-222900451_299486021) *(content in Russian)* from
 standard components.
 
 Before this, only at our very first acquaintance with "Apiary Defence" ([Module
@@ -48,7 +48,7 @@ number of research questions about the actions of the "Ant", for example:
 
 - How does the "Ant" behave on an empty "Polygon" (with none of our drones)?
 - At what distance does it detect drones?
-- How does it react to an enemy—does it really go for the nearest one? Does its behavior
+- How does it react to an enemy — does it really go for the nearest one? Does its behavior
   differ when it meets drones of different types?
 
 To get answers to these questions, you will probably need to carry out experiments on the
@@ -65,10 +65,10 @@ State changes are connected with the events that occur. The analysis of the beha
 the "Ant" can be turned into obvious trigger events that cause a change of state. For
 example, detecting an enemy or destroying it.
 
-Finally, the third stage is expressing the resulting mental picture in a scheme—a state
+Finally, the third stage is expressing the resulting mental picture in a scheme — a state
 machine diagram. All the proposed states, the external and internal transitions with their
 events, and the related actions can now be described according to the rules of HSM: by
-naming the states and using the modules—commands and events—of "Apiary Defence".
+naming the states and using the modules — commands and events — of "Apiary Defence".
 
 ![The "Ant" diagram](images/ant-handmade-diagram.jpg)
 
@@ -115,10 +115,10 @@ results can be interpreted in two stages:
 
 1.  Examine the *elements of the diagram* proposed by the participant:
 
-    - how the *states* are represented in the diagram—whether they have names, whether the
+    - how the *states* are represented in the diagram — whether they have names, whether the
       names are related to the internal logic of these states, whether the nesting of the
       states makes sense;
-    - which *events* are used—whether the events on the transitions match the states,
+    - which *events* are used — whether the events on the transitions match the states,
       whether the guard conditions are set correctly, whether there are conflicts between
       transitions triggered by the same events, whether the participant has introduced new
       events that are not present in the program (if the diagram is drawn on paper);
