@@ -11,7 +11,7 @@ grows a single crop, for example tomatoes, without constant human involvement.
 ## Autonomous systems outside the game
 
 A smart greenhouse is run by a controller that, following its program, opens the windows,
-switches on the fans, waters the soil—and does all this depending on the *measured
+switches on the fans, waters the soil — and does all this depending on the *measured
 parameters* of the environment (whether it is day or night, what the temperature and
 humidity are, and so on). For this, the controller must be programmed so that it takes into
 account how the real world affects our system.
@@ -21,8 +21,8 @@ account how the real world affects our system.
 There are a great many objects and processes in the world that we as engineers may or may
 not take into account. For example, the Sun gives light, heat, and ultraviolet radiation,
 it is linked to magnetic storms, and so on. For our system to work, a single parameter of
-the Sun is enough—the light level. We will use this parameter to determine the time of
-day—whether it is day or night—and to program the corresponding day and night operation
+the Sun is enough — the light level. We will use this parameter to determine the time of
+day — whether it is day or night — and to program the corresponding day and night operation
 of the system.
 
 ![A real-world phenomenon, the significant parameter, and decision
@@ -49,7 +49,7 @@ is running out.
 
 These graphs show the difference between *continuous* and *discrete* quantities well. The
 light level and the temperature are continuous function graphs, while the fan mode takes
-only one of two possible values—it is a discrete quantity. The control system takes both
+only one of two possible values — it is a discrete quantity. The control system takes both
 continuous and discrete quantities into account. Digital systems constantly have to
 translate continuous notions into discrete ones and back.
 
@@ -76,14 +76,14 @@ a plane.
 
 To change the character of this movement, its trajectory, you need to apply control
 actions. The actions are shown as vectors on the trajectory and also on a separate graph
-below—the graph of the *movement control process*, which shows the deviations to the right
+below — the graph of the *movement control process*, which shows the deviations to the right
 or left as separate pulses. The control process graph is continuous too, but it takes
 certain positive and negative values at the moments of the control actions.
 
 The work of such a control system can be represented as a state machine, which is shown to
 the right of the graph. The absence of control actions corresponds to the `Continue`
 state, from which the machine can go to the states for turning right and left. It turns
-out that a state machine is a control process *folded in time*. And vice versa—if you
+out that a state machine is a control process *folded in time*. And vice versa — if you
 wish, you can unfold a state machine in time as a control process.
 
 In the same way, we can unfold in time the smart greenhouse state machine shown in the
@@ -117,8 +117,8 @@ Now that we have sorted out the theory, let us try to solve a problem.
 > indicator showing that the tank is out of water light up?
 
 This module is the most difficult one in terms of theory: in it we not only dealt with a
-real example of a control system with a state machine but also told continuous and
-discrete models apart and matched them when recreating the greenhouse control process over
+real example of a control system with a state machine but also distinguished continuous and
+discrete models and matched them when recreating the greenhouse control process over
 time. We hope that studying the smart greenhouse in theory will inspire you to build and
 program one in reality.
 
@@ -155,10 +155,10 @@ Let us look at three different ways of using this material on the smart greenhou
     the state machine, and the description of how the greenhouse works are a good model for
     creating your own greenhouse. The state machine can easily be transferred to a program
     editor such as the [*Cyberiada IDE*](https://method.insitulab.pro/cyberiada)
-    (in Russian) to program and flash a real Arduino controller that will run your smart
+    *(content in Russian)* to program and flash a real Arduino controller that will run your smart
     greenhouse. So if you fully understand the model in theory, it will be easier for you
     to bring it to life.
 
 The different levels of difficulty of these options allow the teacher to carry out several
-different scenarios with one and the same example, moving towards programming ever more
+different scenarios with the same example, moving towards programming ever more
 complex real systems.
