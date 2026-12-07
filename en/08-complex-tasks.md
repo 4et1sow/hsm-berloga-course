@@ -4,7 +4,7 @@
 
 # 8. Complex tasks
 
-In this module we will apply our knowledge of the HSM language to solve a difficult
+In this module, we will apply our knowledge of the HSM language to solve a difficult
 practical problem. In the game "Apiary Defence" you can not only play through more and more
 difficult levels with waves of enemy drones but also experiment and practice on a special
 level, the "Polygon" (*Полигон*).
@@ -96,7 +96,7 @@ congratulations, you have solved this difficult problem!
 
 ## Notes for the teacher
 
-In this module we met the most difficult problem of our course. Its difficulty also lies in
+In this module, we met the most difficult problem of our course. Its difficulty also lies in
 the fact that it is complex, that is, it touches on many different areas of programming that
 we worked with in the previous modules of the course.
 
@@ -133,7 +133,7 @@ After that, the students, supported by the teacher, can start looking for a new 
 solving. For example, they can start formulating auxiliary problems on their own, that is,
 problems that they are able to solve and that will help them solve the main one.
 
-In this module we tried to follow this path: we formulated several auxiliary problems which,
+In this module, we tried to follow this path: we formulated several auxiliary problems which,
 once we had put the whole solution together, helped us solve the main problem.
 
 In the problem-based form of organizing the learning process, the students — on their own,
