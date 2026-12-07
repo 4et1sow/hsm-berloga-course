@@ -5,17 +5,17 @@
 # 9. Programming tournament
 
 In this module we will learn how to organize a *programming tournament* in the game "Apiary
-Defence". A programming tournament in the game can be a sporting event—essentially,
-esports—with winners and prizes, but a tournament can also be seen as a special competitive
+Defence". A programming tournament in the game can be a sporting event — essentially,
+esports — with winners and prizes, but a tournament can also be seen as a special competitive
 format in education, where participants can test their real knowledge in a competitive
 environment.
 
 ## What kinds of tournaments are there?
 
-Tournaments can be *individual* or *team* ones, where a team of participants shares one
+Tournaments can be *individual* or *team* tournaments, where a team of participants shares one
 device. Here we will look at examples of the team format, because it encourages discussion
 inside the team and creates an environment for growth: working at a shared device, the
-participants have to reconcile different hypotheses and versions, draw schemes, and come
+participants have to reconcile different hypotheses and versions, draw diagrams, and come
 to common decisions.
 
 A tournament involves solving a common task or challenge, equal conditions for all
@@ -48,7 +48,7 @@ only in the last wave, the previous waves can be played with deliberately many d
 the extra drones can be sold before the last wave starts. In other words, the score will
 be biased toward completing only the last wave.
 
-Therefore we recommend a more complex but fairer way of counting the energy honey each
+Therefore, we recommend a more complex but fairer way of counting the energy honey each
 participant spends: *record the amount of honey the participants spend in each wave, and
 add up the results when the level is completed*.
 
@@ -75,7 +75,7 @@ The tournament rules define and approve its key parameters:
 - *difficulty levels and leagues:* if the participants' skill levels differ a lot, it may
   be worth splitting them into a beginner league and an advanced league that compete
   independently, with tasks of different difficulty; here it is also important to decide
-  how the participants will be assigned to the leagues—by formal requirements, by choice,
+  how the participants will be assigned to the leagues — by formal requirements, by choice,
   or by the results of a preliminary selection;
 - *tournament dates:* solving the task can take from one and a half to three hours. It is
   important to decide when the qualifying stage will take place (in person or online) and
@@ -106,18 +106,18 @@ own or as an additional condition for the resource-saving task:
     a harder task for more advanced participants. Solving it requires knowing the
     characteristics of each drone type, as well as tactical moves to coordinate them.
 
-3.  **"Decoy Drone".** *Complete the first level of the game using in every wave at least
+3.  **"Decoy Drone".** *Complete the first level of the game using, in every wave, at least
     one non-combat drone that draws the enemies to itself.* We already looked at this
     tactic in the previous modules; here it is presented as a tournament task. Since one of
     the drones draws the enemy drones to itself, the other drones can attack the enemies
-    without being punished. In this case the participants will need to think through and
+    with impunity. In this case the participants will need to think through and
     implement the smartest possible movement algorithm for the "Decoy Drone", including
     learning to go around obstacles, avoid damage, and so on.
 
 ### 3. Preparation
 
 First of all, you need to open registration for participants or teams. For this you can
-use the [*"Talent" platform*](https://talent.kruzhok.org/) (in Russian) of the NTI Circle
+use the [*"Talent" platform*](https://talent.kruzhok.org/) *(content in Russian)* of the NTI Circle
 Movement (the network of technical clubs of the National Technology Initiative, NTI). In
 this case you will get automatic analytics and can generate certificates for participants
 and winners, which may later bring the participants extra points for individual
@@ -128,9 +128,9 @@ You need to choose a suitable room and equipment for the tournament. The room mu
 the requirements of the rules. "Apiary Defence" can be run on desktop computers, tablets,
 or mobile phones. Install the latest available version of the game at the participants'
 workstations (the desktop version can be downloaded from the [*website with materials about
-programming in Berloga*](https://platform.kruzhok.org/program) (in Russian), the mobile
+programming in Berloga*](https://platform.kruzhok.org/program) *(content in Russian)*, the mobile
 versions from the [*game website or RuStore*](https://www.rustore.ru/catalog/app/org.kruzhok.apiarydefence)
-(in Russian; RuStore is a Russian app store)). If the participants use their own devices,
+*(content in Russian)* (RuStore is a Russian app store)). If the participants use their own devices,
 make sure this does not break the equal conditions of participation.
 
 Finally, make sure the participants are familiar with the tournament rules. Before the
