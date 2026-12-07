@@ -202,6 +202,8 @@ that we might have missed in the game itself. But right now we are interested in
 
 ![The information panel of the "Stapler" drone](images/stepler-info-panel.jpg)
 
+*Labels:* **ДЕЙСТВИЕ** — weapon action area; **Степлер** — "Stapler"; **ОЗ** — health; **Программа: СТЕПЛЕР** — Program: STAPLER; **cd:/** — programming button; **На максимум** — To the max (removes the safe pressure limiter of the compressor and significantly increases the drone’s rate of fire).
+
 *[Slide 10]*
 
 We are now in the program editor.
