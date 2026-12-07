@@ -15,7 +15,7 @@ environment.
 Tournaments can be *individual* or *team-based*, where a team of participants shares one
 device. Here we will look at examples of the team format, because it encourages discussion
 inside the team and creates an environment for growth: working at a shared device, the
-participants have to reconcile different hypotheses and versions, draw diagrams, and come
+participants have to agree on different hypotheses and versions, draw diagrams, and come
 to common decisions.
 
 A tournament involves solving a common task or challenge, equal conditions for all
