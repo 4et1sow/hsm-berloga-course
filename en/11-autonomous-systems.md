@@ -80,8 +80,8 @@ below — the graph of the *movement control process*, which shows the deviation
 or left as separate pulses. The control process graph is continuous too, but it takes
 certain positive and negative values at the moments of the control actions.
 
-The work of such a control system can be represented as a state machine, which is shown to
-the right of the graph. The absence of control actions corresponds to the `Continue`
+The work of such a control system can be represented as a state machine, which is depicted 
+on the right side of the graph. The absence of control actions corresponds to the `Continue`
 state, from which the machine can go to the states for turning right and left. It turns
 out that a state machine is a control process *folded in time*. And vice versa — if you
 wish, you can unfold a state machine in time as a control process.
@@ -111,9 +111,11 @@ states.
 Now that we have sorted out the theory, let us try to solve a problem.
 
 ### Problem
-> Assuming the weather stays the same, continue the greenhouse operation beyond the first 24 hours. What will happen to the greenhouse? Will the water in the tank run out within 60 hours of operation? If so, at what time will the red indicator showing that the tank is out of water light up?
+> Assuming the weather stays the same, continue the greenhouse operation beyond the first 24 hours.  
+What will happen to the greenhouse? Will the water in the tank run out within 60 hours of operation?  
+If so, at what time will the red indicator showing that the tank is out of water light up?
 
-This module is the most difficult one in terms of theory: in it we not only dealt with a
+This module is the most difficult one in terms of theory: we not only dealt with a
 real example of a control system with a state machine but also distinguished continuous and
 discrete models and matched them when recreating the greenhouse control process over
 time. We hope that studying the smart greenhouse in theory will inspire you to build and
@@ -130,7 +132,7 @@ You can use the infographic, which brings together all the schemes discussed in 
 module, to study the work of the greenhouse closely or to set various learning problems
 based on this material.
 
-Let us look at three different ways of using this material on the smart greenhouse:
+Let us look at three different ways of using this material on the smart greenhouse.
 
 1.  We have looked at the "forward problem": reconstructing the greenhouse operation after
     the first 24 hours and answering the question of when the water will run out. This
@@ -151,8 +153,8 @@ Let us look at three different ways of using this material on the smart greenhou
     to picture it in your mind, and often to calculate it as well. Our greenhouse scheme,
     the state machine, and the description of how the greenhouse works are a good model for
     creating your own greenhouse. The state machine can easily be transferred to a program
-    editor such as the [*Cyberiada IDE*](https://method.insitulab.pro/cyberiada)
-    *(content in Russian)* to program and flash a real Arduino controller that will run your smart
+    editor such as the [*Cyberiada IDE*](https://method.insitulab.pro/cyberiada) *(content in Russian)*  
+    to program and flash a real Arduino controller that will run your smart
     greenhouse. So if you fully understand the model in theory, it will be easier for you
     to bring it to life.
 
