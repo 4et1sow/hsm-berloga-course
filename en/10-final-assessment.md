@@ -71,15 +71,6 @@ naming the states and using the modules — commands and events — of "Apiary D
 
 ![The "Ant" diagram](images/ant-handmade-diagram.jpg)
 
-*Labels: Захват Базы — Capture base; Сканер.ПоискПротивникаПоДистанции(min) —
-Scaner.FindRivalByDistance(min); ВПЕРЕД — Forward; ЗАДАТЬ КООРДИНАТУ (150) — SetCoordinate
-(150); ДВИГАТЬСЯ ПО КООРДИНАТАМ — MoveToCoordinates; ДВИЖЕНИЕСТОП — Navigation.Stop;
-ПРЕПЯТСТВИЕ — obstacle; НА БАЗУ — To base; СБРОС КООРДИНАТ — ResetCoordinates; ДВИГАТЬСЯ К
-БАЗЕ — MoveToBase; ДИСТАНЦИЯ ДО ЦЕЛИ ≤ 20 — distance to target ≤ 20; Отбиваться — Fight
-back; СБЛИЖЕНИЕ — Approach; ДВИГАТЬСЯ К ЦЕЛИ — MoveToTarget; В ЗОНЕ — in range; ВНЕ ЗОНЫ —
-out of range; АТАКА — Attack; АКТИВИЗИРОВАТЬ ОРУЖИЕ — Weapon.Activate; ЦЕЛЬ ПОТЕРЯНА —
-target lost; ЦЕЛЬ УНИЧТОЖЕНА — target destroyed.*
-
 You can also use the "Polygon" level to simulate the "Ant" state machine loaded into an
 "Autoborder" and thus verify how accurate the proposed solution is.
 
