@@ -46,8 +46,8 @@ program?
 The rover is controlled by the state machine diagram shown in the figure. This diagram
 shows actions as icons on the same principle as "Apiary Defence", and it also keeps the
 notation for events (yellow frames) and parameters (gray frames). The rover's modules are
-similar to the drone's modules—target scanning, timer setting, and navigation—and work in
-the same way. Note the *initial pseudostate* marked on the left and the *final state*—the
+similar to the drone's modules — target scanning, timer setting, and navigation — and work in
+the same way. Note the *initial pseudostate* marked on the left and the *final state* — the
 double circle in the lower right corner of the diagram: reaching it means that the program
 has finished.
 
@@ -124,7 +124,7 @@ coordinates of this buoy are stored as the target.
 
 As a result, the bathyscaphe completes the circle, starts a new one and, on receiving the
 signal from buoy No. 5 again, goes to `Underwater search::Moving to bearing`, which leads it
-to treasure "G"—this is the *correct answer*.
+to treasure "G" — this is the *correct answer*.
 
 ![The final path of the bathyscaphe](images/submarine-final.png)
 
@@ -142,8 +142,8 @@ pedagogy), whose elements you have already met in this course.
 
 When learning something new, it is important to solve problems and to act on different
 material. This does more than broaden your horizons. By the end of the seventh module we
-can already see that state machines can describe very different systems—invented and
-real—in a common language that allows variations. In the first modules we had to compare
+can already see that state machines can describe very different systems — invented and
+real — in a common language that allows variations. In the first modules we had to compare
 the experience gained in the game "Apiary Defence" with drawing schemes and discussing the
 resulting versions together, in order to reconstruct the overall picture of how a
 programmer and a control engineer think. In this module we tried to apply the ways of
