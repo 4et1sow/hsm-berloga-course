@@ -149,8 +149,7 @@ competition.
 A tournament can be not just a bright event at your school or club, but also a tool in the
 teacher's hands. Let us look at the two main ways of using a tournament in teaching.
 
-The first way is for students to discover, through the tournament, the limits of their
-knowledge. During the tournament, students notice how far their solutions fall behind the
+The first way is for students to discover the limits of their knowledge through the tournament. During the tournament, students notice how far their solutions fall behind the
 others or, on the contrary, get ahead of them. In this case it is very important to review
 the best solutions after the tournament. The winning participants or teams should present
 their solutions to the whole class in detail: which approaches and algorithms they used,
