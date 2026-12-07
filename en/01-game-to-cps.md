@@ -13,11 +13,11 @@ principles:
 
 1.  **Thinking matters more than a particular programming language.** We do not just teach
     a programming language: we develop [*the programmer's way of
-    thinking*](https://kruzhok.org/tpost/cfgv6yn3v1-almanah-kiberfiziki-vipusk-1) (in Russian) that the development of modern systems requires, including modeling, building
+    thinking*](https://kruzhok.org/tpost/cfgv6yn3v1-almanah-kiberfiziki-vipusk-1) *(content in Russian)* that the development of modern systems requires, including modeling, building
     distributed systems, serving many users, and applying artificial intelligence.
 2.  **Programming while playing.** We let you take your first steps as a programmer in a
     computer game. Games are the most familiar form for children and teenagers, and [*they
-    can be used for learning*](https://publications.hse.ru/pubs/share/direct/1034870086.pdf) (in Russian).
+    can be used for learning*](https://publications.hse.ru/pubs/share/direct/1034870086.pdf) *(content in Russian)*.
 3.  **Industrial technologies.** School students are often taught with tools that are never
     used anywhere afterward. We take the technologies that professionals in industry really
     use to [*create smart systems*](https://www.state-machine.com/psicc2) and even [*Mars rovers*](https://embeddedonlineconference.com/session/Mars_Perseverance_Software).
@@ -109,7 +109,7 @@ robot](images/virtual-and-real-robot.png)
 Today's engineers and programmers work not only with real objects, such as a robot, but
 also with their virtual representations — digital models of such robots and systems. This
 makes it possible to understand how robots can act and to teach them to work first in the
-virtual world and and then transfer that work into reality. For this purpose, it is very important for
+virtual world and then transfer them into reality. For this purpose, it is very important for
 engineers to form *ideal representations* of how these systems work and which parameters of
 their work really matter. In this course we will learn programming in a game, but we will be
 able to carry these approaches over into reality, because we will rise to the level of the
@@ -232,7 +232,7 @@ State machine diagrams are a good place to start learning programming for severa
     systems.
 
 As we start learning state machines, we rely on [*the Berloga National Cyber-Physical
-Platform*](https://platform.kruzhok.org/) (in Russian), a nationwide Russian project that
+Platform*](https://platform.kruzhok.org/) *(content in Russian)*, a nationwide Russian project that
 aims to involve school students in technology education. The platform includes four
 components:
 
@@ -274,7 +274,7 @@ Creating any project is a [*long journey*](https://www.lektorium.tv/tutor) *(con
 an idea that should be useful to other people to putting the resulting solution into
 practice. That is why we advise trying simpler formats before starting project work. An
 engineering competition can be such a format. For example, at tournaments for young
-cyber-physicists or at [*NTO Junior*](https://junior.ntcontest.ru/) *(content in Russian)* — (the junior track of the National Technology Olympiad), 
+cyber-physicists or at [*NTO Junior*](https://junior.ntcontest.ru/) *(content in Russian)* (the junior track of the National Technology Olympiad), 
 you can use the same principles of system development and the same programming language, 
 building "tabletop" autonomous systems and competing with other participants. 
 And an even simpler, very first step can be solving specific practical problems, even in a computer game. 

@@ -87,7 +87,7 @@ in the game. To do this, you can draw a scheme like the one below.
 
 ![The space of the game field](images/field-layout.png)
 
-If you start the measuring the drone from the lower left corner, the coordinates of its center
+If you start the measuring drone from the lower left corner, the coordinates of its center
 will be (5, 5), because the drone itself takes up a whole cell during placement (let's
 take its size as 10 by 10 units). Then, when it moves 145 units up or to the right
 (and it is easy to find out that this is the possible maximum), you can see that the center

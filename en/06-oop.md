@@ -126,7 +126,7 @@ Let's look at the `Navigation` module of the drones in "Apiary Defence". This mo
 raise events, for example, when the drone's movement is completed or when the drone collides
 with an obstacle. The module also contains commands for resetting or setting coordinates,
 for starting a movement towards a particular goal, or for stopping it. Besides, the
-`Navigation` module can be described by a set of parameters. Some of them acan be used directly 
+`Navigation` module can be described by a set of parameters. Some of them can be used directly 
 in the program (for example, the last distance traveled, `LastMoveDistance`
 (*ПоследняяДистанция*), or the speed of the drone, `Speed` (*Скорость*)), while others are 
 internal parameters or constants of the drone (for example, its dimensions, which 
@@ -145,8 +145,7 @@ virtual world of the game and controlling the system of drones.
 ## A problem to solve on your own
 
 ### Problem
-> Modify the program so that the drone returns to the base, repairs itself, 
-and then goes back into combat if its integrity is below 50 %.
+> Modify the program so that, if the drone's integrity is below 50 %, it returns to the base, repairs itself, and then goes back into combat.
 
 ## Notes for the teacher
 

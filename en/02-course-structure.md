@@ -6,7 +6,7 @@
 
 Our course consists of the following parts:
 
-- [The first module](01-game-to-cps.md), with which you have already familiarized yourself,  
+- [The first module](01-game-to-cps.md), which you have already read,  
 shows why this course is needed and gives an introduction to programming cyber-physical systems.
 - The next three modules ([3](03-apiary-defence.md), [4](04-states.md), [5](05-events.md))
   show how to play and program in "Apiary Defence" and introduce the basics of the extended
