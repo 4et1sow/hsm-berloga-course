@@ -125,7 +125,8 @@ or on the transitions, in line with the module structure of the drone) and their
 
 2.  Analyze the *diagram as a whole*:
 
-    - Preservation of the logic of event-driven programming: actions and changes happen when events occur, not one after another as in a flowchart.
+    - Preservation of the logic of event-driven programming: actions and changes happen  
+when events occur, not one after another as in a flowchart.
     - Use of the state hierarchy to single out the general actions of the drone in the program.
     - Completeness of the diagram in terms of starting the work and reaching the result.
     - Correct connectivity of the diagram, with no unreachable states or "dead ends".
