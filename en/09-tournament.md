@@ -112,16 +112,16 @@ own or as an additional condition for the resource-saving task:
     that draws the enemies to itself in every wave.* We already explored this
     tactic in the previous modules, here it is presented as a tournament task. Since one of
     the drones draws the enemies to itself, the other drones can attack the enemy drones
-    with impunity. In this case the participants will need to think through and
+    freely. In this case the participants will need to think through and
     implement the smartest possible movement algorithm for the "Decoy Drone", including
     learning to go around obstacles, avoid damage, and so on.
 
 ### 3. Preparation
 
-First of all, you need to open registration for participants or teams. For this you can
+First of all, you need to open a registration form for participants or teams. For this you can
 use the [*"Talent" platform*](https://talent.kruzhok.org/) *(content in Russian)* of the NTI Circle
 Movement (the network of technical clubs of the National Technology Initiative, NTI). In
-this case you will get automatic analytics and can generate certificates for participants
+this case you will get automatic analytics and ability to generate certificates for participants
 and winners, which may later bring the participants extra points for individual
 achievements when they apply to university (Russian universities add such points to the
 admission score).
