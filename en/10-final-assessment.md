@@ -92,7 +92,7 @@ try to reconstruct their state machines too, to understand exactly how they diff
 
 ## Notes for the teacher
 
-The most tricking part of any assessment is interpreting its results. Let us see how
+The most interesting part of any assessment is interpreting its results. Let us see how
 the teacher can run the assessment properly and interpret its results.
 
 There are two ways to run the assessment.
@@ -114,27 +114,16 @@ results can be interpreted in two stages.
 
 1.  Examine the *elements of the diagram* proposed by the participant:
 
-    - How the *states* are represented in the diagram — whether they have names, whether the
-      names are related to the internal logic of these states, whether the nesting of the
-      states makes sense.
-    - Which *events* are used — whether the events on the transitions match the states,
-      whether the guard conditions are set correctly, whether there are conflicts between
-      transitions triggered by the same events, whether the participant has introduced new
-      events that are not present in the program (if the diagram is drawn on paper);
-    - whether the *actions* in the diagram are set correctly (in the entry or exit behavior
-      of the states or on the transitions, in line with the module structure of the drone),
-      whether the actions of the drone fit its states in meaning.
+    - How the *states* are represented in the diagram: presence of names, relation of the names to the internal logic of the states, and appropriateness of state nesting.
+    - Which *events* are used: correspondence of events on the transitions to the states, correctness of guard conditions, absence of conflicts between transitions triggered by the same events, and introduction of new events not present in the program (if the diagram is drawn on paper).
+    - Correctness of the *actions* in the diagram (in the entry or exit behavior of the states or on the transitions, in line with the module structure of the drone) and their semantic fit with the states.
 
 2.  Analyze the *diagram as a whole*:
 
-    - whether the logic of event-driven programming is kept: actions and changes happen
-      when events occur, not one after another as in a flowchart;
-    - whether the state hierarchy is used to single out the general actions of the drone in
-      the program;
-    - whether the diagram is complete in terms of starting the work and reaching the
-      result;
-    - whether the diagram is correctly connected, with no unreachable states or "dead
-      ends".
+    - Whether the logic of event-driven programming is kept: actions and changes happen when events occur, not one after another as in a flowchart.
+    - Whether the state hierarchy is used to single out the general actions of the drone in the program.
+    - Whether the diagram is complete in terms of starting the work and reaching the result.
+    - Whether the diagram is correctly connected, with no unreachable states or "dead ends".
 
 Each of these points is backed by the content of our course. For example, if the
 participants of the assessment have a poor command of states or events, you can go back to
