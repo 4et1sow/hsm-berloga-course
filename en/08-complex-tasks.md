@@ -117,15 +117,15 @@ certainly manage, one that applies a known method, is suitable for this. In our 
 could be using the drone programming techniques the students have already worked out against
 new enemies placed on the field.
 
-The teacher's next step is more interesting: to give a task that is worded in a similar way,
-or in terms of the familiar problems. But such ones that the methods of working the students
-already have are not enough to solve it. This provokes a situation of failure: acting out of
+The teacher’s next step is more interesting: to give a task that looks familiar or is worded 
+in the same terms as problems the students already know, yet cannot be solved 
+with the methods they currently have. This provokes a situation of failure: acting out of
 habit, the students cannot solve it.
 
 A failure is not just giving up on a problem that is too difficult. It is important for the
 teacher to step into a reflective position together with the students (position 1 in the
 scheme) and discuss what exactly happened, what they wanted to do, what they tried to do,
-which methods did not work, and which methods and knowledge are missing for the solution.
+which methods did not work, and which methods and knowledge are missing for the right solution.
 
 After that, the students, supported by the teacher, can start looking for a new method of
 solving. For example, they can start formulating auxiliary problems on their own, that is,
@@ -134,14 +134,14 @@ problems that they are able to solve and that will help them solve the main one.
 In this module, we tried to follow this path: we formulated several auxiliary problems which,
 once we had put the whole solution together, helped us solve the main problem.
 
-In the problem-based form of organizing the learning process, the students — on their own,
-though with the teacher's support — arrive at forming a new method, which they can then
+In the problem-based form of organizing the learning process, the students (on their own,
+though with the teacher's support) arrive at forming a new method, which they can then
 transfer to other material themselves. For this, during the final reflection (position 2 in
 the scheme), they need to compare the original and the new method of working, in our case,
 of programming and control using state machines.
 
-A feature of the problem-based form of organization is that we cannot guarantee an exact
-sequence of actions or a strict course of the lesson. The teacher has to work with a "live"
+A feature of the problem-based form of organization is that we cannot guarantee that the lesson 
+will follow a fixed sequence of actions or a strictly planned course. The teacher has to work with a "live"
 situation and with the students' versions, not only with their planned standard answers and
 hypotheses. Therefore, the problem-based form of organization is a rather difficult element
 of teaching, but a necessary one if we want the students to develop generalized ways of
