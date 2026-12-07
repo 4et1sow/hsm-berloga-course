@@ -118,10 +118,8 @@ own or as an additional condition for the resource-saving task:
 
 ### 3. Preparation
 
-First of all, you need to open a registration form for participants or teams. For this you can
-use the [*"Talent" platform*](https://talent.kruzhok.org/) *(content in Russian)* of the NTI Circle
-Movement (the network of technical clubs of the National Technology Initiative, NTI). In
-this case you will get automatic analytics and ability to generate certificates for participants
+First of all, open registration for participants or teams. You can use the [*"Talent" platform*](https://talent.kruzhok.org/) *(content in Russian)* of the NTI Circle
+Movement (the network of technical clubs of the National Technology Initiative, NTI). This gives you automatic analytics and the ability to generate certificates for participants
 and winners, which may later bring the participants extra points for individual
 achievements when they apply to university (Russian universities add such points to the
 admission score).
