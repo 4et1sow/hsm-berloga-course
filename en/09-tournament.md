@@ -52,7 +52,7 @@ the extra drones can be sold before the last wave starts. In other words, the sc
 be biased toward completing only the last wave.
 
 Therefore, we recommend a more complex but fairer way of counting the energy honey each
-participant spends: *record the amount of honey the participants spend in each wave, and
+participant spends: *record the amount of energy honey the participants spend in each wave, and
 add up the results when the level is completed*.
 
 The honey spent in a wave is the total cost of all the drones placed on the field in that
@@ -71,25 +71,25 @@ steps of organizing and running a tournament.
 
 The tournament rules define and approve its key parameters:
 
-- *participants:* school students or university students, the allowed ages, grades; other
-  restrictions on the tournament participants;
-- *number of stages:* whether the tournament has several stages, for example, a qualifying
-  round and a final, or only one stage;
-- *difficulty levels and leagues:* if the participants' skill levels differ a lot, it may
+- *Participants.* School students or university students, the allowed ages, grades; other
+  restrictions on the tournament participants.
+- *Number of stages.* Whether the tournament has several stages, for example, a qualifying
+  round and a final, or only one stage.
+- *Difficulty levels and leagues.* If the participants' skill levels differ a lot, it may
   be worth splitting them into a beginner league and an advanced league that compete
-  independently, with tasks of different difficulty; here it is also important to decide
+  independently, with tasks of different difficulty. Here it is also important to decide
   how the participants will be assigned to the leagues — by formal requirements, by choice,
-  or by the results of a preliminary selection;
-- *tournament dates:* solving the task can take from one and a half to three hours. It is
+  or by the results of a preliminary selection.
+- *Tournament dates.* Solving the task can take from one and a half to three hours. It is
   important to decide when the qualifying stage will take place (in person or online) and
-  how much time will pass before the final task;
-- *tournament organizers:* who is on the organizing committee and what each organizer is
+  how much time will pass before the final task.
+- *Tournament organizers.* Who is on the organizing committee and what each organizer is
   responsible for.
 
 ### 2. Choosing the task
 
 Besides the resource-saving task discussed above, you can take one of the tasks developed
-for "Apiary Defence" as the tournament task, or come up with your own. Let us briefly look
+for "Apiary Defence" as the tournament task, or come up with your own one. Let us briefly look
 at a few tasks from this set that suit a tournament well and can be used either on their
 own or as an additional condition for the resource-saving task:
 
@@ -98,7 +98,6 @@ own or as an additional condition for the resource-saving task:
     can manage this task. This class of tasks is good at encouraging programming, because
     the "Stapler" is a tactically very interesting drone with a weak default program. You
     can use harder versions of this task:
-
     1.  *Complete the first level of the game using only three "Stapler" drones.*
     2.  *Complete the "Tutorial" level using only one "Stapler" drone.*
     3.  *Complete the second or even the third level of the game using only "Staplers".*
@@ -106,13 +105,13 @@ own or as an additional condition for the resource-saving task:
 2.  **"A job for everyone".** *Complete the first level of the game using drones of all
     types in every wave.* This means that the participants need to use at least one drone
     of each type in every wave: "Autoborder", "Stapler", "Smoker", and "Generator". This is
-    a harder task for more advanced participants. Solving it requires knowing the
-    characteristics of each drone type, as well as tactical moves to coordinate them.
+    a harder task for more advanced participants. Solving it requires knowledge of the characteristics  
+    of each drone type, as well as of the tactical moves needed to coordinate them.
 
-3.  **"Decoy Drone".** *Complete the first level of the game using, in every wave, at least
-    one non-combat drone that draws the enemies to itself.* We already looked at this
-    tactic in the previous modules; here it is presented as a tournament task. Since one of
-    the drones draws the enemy drones to itself, the other drones can attack the enemies
+3.  **"Decoy Drone".** *Complete the first level of the game using at least one non-combat drone  
+    that draws the enemies to itself in every wave.* We already explored this
+    tactic in the previous modules, here it is presented as a tournament task. Since one of
+    the drones draws the enemies to itself, the other drones can attack the enemy drones
     with impunity. In this case the participants will need to think through and
     implement the smartest possible movement algorithm for the "Decoy Drone", including
     learning to go around obstacles, avoid damage, and so on.
