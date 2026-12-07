@@ -2,7 +2,7 @@
 [Course authors: Alexey Fedoseev aleksey@fedoseev.net and Anita Khodova anita-hodova@inbox.ru]: #
 [The text is distributed under the GNU Free Documentation License (version 1.3)]: #
 
-# 7. HSM outside "Apiary Defence"
+# 7. HSM outside of "Apiary Defence"
 
 In the previous modules we have already shown examples of state machine diagrams that do not
 come from "Apiary Defence": the programs of a microwave with a grill, a smart greenhouse,
