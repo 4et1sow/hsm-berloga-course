@@ -114,9 +114,14 @@ results can be interpreted in two stages.
 
 1.  Examine the *elements of the diagram* proposed by the participant:
 
-    - How the *states* are represented in the diagram: presence of names, relation of the names to the internal logic of the states, and appropriateness of state nesting.
-    - Which *events* are used: correspondence of events on the transitions to the states, correctness of guard conditions, absence of conflicts between transitions triggered by the same events, and introduction of new events not present in the program (if the diagram is drawn on paper).
-    - Correctness of the *actions* in the diagram (in the entry or exit behavior of the states or on the transitions, in line with the module structure of the drone) and their semantic fit with the states.
+    - How the *states* are represented in the diagram: presence of names, relation of the names  
+to the internal logic of the states, and appropriateness of state nesting.
+    - Which *events* are used: correspondence of events on the transitions to the states,  
+correctness of guard conditions, absence of conflicts between transitions triggered  
+by the same events, and introduction of new events not present in the program  
+(if the diagram is drawn on paper).
+    - Correctness of the *actions* in the diagram (in the entry or exit behavior of the states  
+or on the transitions, in line with the module structure of the drone) and their semantic fit with the states.
 
 2.  Analyze the *diagram as a whole*:
 
