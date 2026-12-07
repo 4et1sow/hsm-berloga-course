@@ -11,8 +11,7 @@ level, the "Polygon" (*Полигон*).
 
 ## The "Polygon" level
 
-The "**Polygon**" lets you place your own drones, as well as enemy drones, without any
-restrictions, including as an endless wave. You can even place enemies of any kind and study
+The **Polygon** allows you to freely place both your own drones and enemy drones, including as an endless wave. You can even place enemies of any kind and study
 their behavior, even if you have not met them in the game yet. As on a normal level, the
 game goes on until you destroy all the enemies or your base is completely destroyed.
 
