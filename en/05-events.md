@@ -43,7 +43,7 @@ without changing the current state.
 
 Imagine riding a bicycle. As you ride, you have to keep correcting your position and
 course: leaning to the right and to the left to keep your balance. We could make child
-states and switch between them, but it is much more concise to implement this behavior
+states and transition between them, but it is much more concise to implement this behavior
 without changing states — with internal transitions triggered by events and the handling of
 these events. This way, one state, `Keep balance`, can describe a complex behavior.
 

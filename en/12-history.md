@@ -89,8 +89,8 @@ orders. The world of the 21st-century consumer economy has its roots in this inn
 
 ![Relay](images/relay.png)
 
-The main element of the telegraph and of telephone exchanges — the relay, which can switch
-states under the action of an electromagnetic field — became the unit of the new digital
+The main element of the telegraph and of telephone exchanges — the relay, which can transition between
+the states under the action of an electromagnetic field — became the unit of the new digital
 civilization, its basic logic element. Relays and the systems built on them became
 full-fledged autonomous operators: they gradually replaced switchboard operators and then
 became the basis of complex control systems, from industrial automation to the first
@@ -101,9 +101,9 @@ computers of World War II.
 World War II became a battlefield and a race of engineers. Autonomous control systems
 became part of air defense, and the first computers were used to break codes. In the
 pursuit of speed, relays were replaced by vacuum tubes, which were less reliable but made
-control systems much faster, since switching a state no longer required physical movement.
-The first serially produced computers in the USA and the USSR were built on this
-technology.
+control systems much faster, since transitioning between the states no longer required 
+physical movement. The first serially produced computers in the USA and the USSR 
+were built on this technology.
 
 ![Transistors](images/transistors.png)
 

@@ -17,7 +17,7 @@ operating modes, and a laptop can go into sleep mode.
 
 At any moment, a program can be in only one state at each level of the hierarchy. States
 can change depending on the situation the drone or the laptop is in. Like an automaton, a
-state machine switches between states when certain *events* occur. This approach to
+state machine transitions between states when certain *events* occur. This approach to
 programming is called *event-driven*.
 
 ![The program of the retreating "Stapler"](images/stepler-program-retreat.png)
@@ -57,7 +57,7 @@ Let us look at one more example of a hierarchical state machine: the program of 
 greenhouse. The diagram describes two parent (composite) states: `Day` and `Night`. These
 states contain child states. Thus, the `Day` state contains the `Moderate` and `Hot`
 states. In the `Day` state, the greenhouse controller monitors the temperature and,
-depending on the thermometer readings, switches between the child states, each with its own
+depending on the thermometer readings, transitions between the child states, each with its own
 commands: in the `Moderate` state, the window must be opened halfway and the fan turned
 off, and in the `Hot` state, the window must be opened fully and the fan turned on. In the
 same way, the greenhouse controller changes the child states at night, based on the
