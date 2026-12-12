@@ -61,12 +61,12 @@ the base can be one such state. Another example is chasing a target and attackin
 You can already see the first hints of a hierarchy of nested states emerging.
 
 State changes are related to occuring events. The analysis of the behavior of
-the "Ant" can be turned into obvious trigger events that cause a change of state, for
+the "Ant" can be turned into obvious triggers that cause a change of state, for
 example, detecting an enemy or destroying it.
 
 Finally, the third stage is expressing the resulting mental picture in a scheme — a state
 machine diagram. All the proposed states, the external and internal transitions with their
-events, and the related actions can now be described according to the rules of HSM: by
+triggers, and the related actions can now be described according to the rules of HSM: by
 naming the states and using the modules — commands and events — of "Apiary Defence".
 
 ![The "Ant" diagram](images/ant-handmade-diagram.jpg)
@@ -107,7 +107,7 @@ results can be interpreted in two stages.
 
     - How the *states* are represented in the diagram: presence of names, relation of the names  
 to the internal logic of the states, and appropriateness of state nesting.
-    - Which *events* are used: correspondence of events on the transitions to the states,  
+    - Which *events* are used: correspondence of triggers on the transitions to the states,  
 correctness of guard conditions, absence of conflicts between transitions triggered  
 by the same events, and introduction of new events not present in the program  
 (if the diagram is drawn on paper).

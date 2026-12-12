@@ -15,6 +15,9 @@ program. Events set the dynamics of a program and make it possible to express in
 program the complex behavior of an autonomous system in an environment that is not known
 in advance.
 
+In this course "events" which lead to the change of state - related to occuring transition - 
+are called "triggers", folowwing the naming rules in UML 2.5.1.
+
 ![The program of the retreating "Stapler"](images/stepler-program-retreat.png)
 
 Let's look at an example we already know: the modified "Stapler" program from [Module
@@ -24,7 +27,7 @@ yellow frame. Events have names, often phrased as a completed action, for exampl
 `target lost`, `timer expired`, `door_open`, and so on. The direction of the arrow shows
 how the state changes when this event occurs.
 
-Such transitions are called *external*: the event on them leads to a change of state in the
+Such transitions are called *external*: the trigger on them leads to a change of state in the
 state machine. When the `Scaner` module (*Сканер*) detects a target, the drone goes from
 the `Scan` state to the `Combat::Approach` state. A state cannot have two identical outgoing
 transitions with the same event and no mutually exclusive conditions. Otherwise the
@@ -44,15 +47,15 @@ states and switch between them, but it is much more concise to implement this be
 without changing states — with internal transitions triggered by events and the handling of
 these events. This way, one state, `Keep balance`, can describe a complex behavior.
 
-In a diagram, internal transitions are drawn as an event and the corresponding commands
+In a diagram, internal transitions are drawn as an trigger and the corresponding commands
 inside the state rectangle, below the entry and exit actions (they are covered in more
 detail in the [next module](06-oop.md)). In the textual form of a diagram, 
-an internal transition is written as the event name followed by a slash (/). In "Apiary Defence", 
-the events of internal transitions are also shown as icons in a yellow frame.
+an internal transition is written as the trigger name followed by a slash (/). In "Apiary Defence", 
+the triggers of internal transitions are also shown as icons in a yellow frame.
 
 A state machine diagram describes all the events the program can react to, but only the
 transitions that belong to the *current state* fire. For example, in the default "Stapler"
-program, the transition on the `Scaner.TargetAcquired` event (*Сканер.ЦельПолучена*) fires
+program, the transition on the `Scaner.TargetAcquired` trigger (*Сканер.ЦельПолучена*) fires
 in the `Scan` state but is ignored in all the others. Note that transitions also fire for
 all the *parent* states of the current state.
 
@@ -72,10 +75,10 @@ the game. How big is it?
 To measure the size of the game field, you can combine the `Navigation` and `LED`
 (*Светодиод*) modules. The `Navigation` module can detect when the moving drone collides
 with an obstacle or the edge of the field: at that moment, the
-`Navigation.ObstacleCollision` event (*Навигация.ВстречаСПрепятствием*) occurs.
+`Navigation.ObstacleCollision` trigger (*Навигация.ВстречаСПрепятствием*) occurs.
 
 So you can write a program in which the drone moves up or to the right by a certain number
-of distance units, and each of the two events, `Navigation.ObstacleCollision` or
+of distance units, and each of the two triggers, `Navigation.ObstacleCollision` or
 `Navigation.MoveCompleted` (*Навигация.ДвижениеЗавершено*), lights the LED in its own
 color. By trying different values of the movement distance
 (`Navigation.SetCoordinateUp` (*Навигация.ЗадатьКоординатуВверх*),
@@ -112,13 +115,13 @@ to the test tube every hour").
 (*Таймер*):
 
 - Starting the timer explicitly with the `Timer.Start(interval)` command
-  (*Таймер.Пуск(интервал)*), with the interval given in seconds. The timer event
+  (*Таймер.Пуск(интервал)*), with the interval given in seconds. The timer trigger
   `Timer.Elapsed` (*Таймер.Истёк*) occurs when the set time has passed. This event can
   trigger either an external transition or an internal one, which does not change the
   state. If the event has to be repeated, the timer must be started explicitly again.
-- The `Timer.Tick1S` event (*Таймер.Тик1Секунда*), which the timer generates continuously
+- The `Timer.Tick1S` trigger (*Таймер.Тик1Секунда*), which the timer generates continuously
   every second; it can be handled or ignored.
-- A similar generated event, `Timer.Tick` (*Таймер.Тик*), which occurs 5 times a second,
+- A similar generated trigger, `Timer.Tick` (*Таймер.Тик*), which occurs 5 times a second,
   every 200 ms. This event is useful when a quick, near-instant reaction is needed.
 
 The timer can be a good tool for solving tactical problems in the game. In the previous
@@ -130,7 +133,7 @@ a drone may retreat too far.
 Using timer events, you can write a better program for the "Stapler" that keeps its
 distance to the target. To do this, you can add one more child state to the `Combat` state,
 in which the drone retreats from the target, and call it `Distance`. The transitions between
-the `Attack` and `Distance` states can be triggered by the `Timer.Tick` event with guard
+the `Attack` and `Distance` states can be set off by the `Timer.Tick` trigger with guard
 conditions that check the distance to the target: `TargetAnalyser.DistanceTo`
 (*АнализаторЦели.ДистанцияДо*) must stay within certain limits.
 

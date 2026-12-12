@@ -43,7 +43,7 @@ Let us look at another example, not from "Apiary Defence", the program of a micr
 a grill. This program also has four states: `Heating`, `Grilling`, `Baking`, and
 `Door open`. In this diagram, the initial state is `Heating`; right after entering it, the
 state machine goes to the `Grilling` state. If the door is opened and the corresponding
-event (`OPEN_DOOR`) occurs, the heater is switched off for safety. Note that the
+trigger (`OPEN_DOOR`) occurs, the heater is switched off for safety. Note that the
 `Grilling` and `Baking` states are inside the `Heating` state; this is called a *state
 hierarchy*. It means that `Heating` is a parent (*composite*) state, and `Grilling` and
 `Baking` are its child states. When a state machine is in a child state, it is also in its

@@ -51,7 +51,7 @@ the `Door open` state, the lamp is turned on and off.
 
 A state machine diagram also lets you describe actions that run when events occur.
 Actions can be performed on internal transitions, which are described inside states, for
-example, on the `Navigation.MoveCompleted` event (*Навигация.ДвижениеЗавершено*)
+example, on the `Navigation.MoveCompleted` trigger (*Навигация.ДвижениеЗавершено*)
 ![Navigation.MoveCompleted](images/icon-movement-done.png). The actions on an event can
 also consist of a sequence of several commands.
 
@@ -59,15 +59,15 @@ In this example from the game "Apiary Defence", the program describes the drone 
 forward. On entry to the initial state, three commands are executed: the coordinates are
 reset, a certain relative coordinate is set (150 units up), and the movement to the
 coordinates starts. If this movement is completed, that is, the internal transition on the
-corresponding event fires, the action on the event is performed: the drone lights the green
+corresponding trigger fires, the action on the trigger is performed: the drone lights the green
 LED. If, however, the drone collides with an obstacle, the external transition on the
-`Navigation.ObstacleCollision` event (*Навигация.ВстречаСПрепятствием*) fires, and the drone
-goes to the `Drive to base` state, in which it returns home, and the action on the event no
+`Navigation.ObstacleCollision` trigger (*Навигация.ВстречаСПрепятствием*) fires, and the drone
+goes to the `Drive to base` state, in which it returns home, and the action on the trigger no
 longer happens.
 
 In state machine diagrams, you can also describe actions performed on *external*
-transitions when events occur. Such actions are drawn on the transition arrows after the
-events and guard conditions.
+transitions when triggers occur. Such actions are drawn on the transition arrows after the
+triggers and guard conditions.
 
 Let's look at two "Stapler" programs in "Apiary Defence". In the first program (a), the
 "Stapler" turns on the red LED on entry to the `Combat` state and turns it off on exit.
@@ -94,7 +94,7 @@ have its own state, and the movement itself is done by the commands of the `Navi
 module: `Navigation.SetCoordinate…` (*Навигация.ЗадатьКоординату…*) and
 `Navigation.MoveToCoordinates` (*Навигация.ДвигатьсяПоКоординатам*). The sign that a
 movement is over, and so that the state must change, is the `Navigation.MoveCompleted`
-event.
+trigger.
 
 Now let's return to the objects in "Apiary Defence". The game recreates a virtual environment 
 populated by objects — autonomous systems, or drones. A drone can be thought of 

@@ -17,12 +17,12 @@ First, let us recall the key elements of state machine diagrams that we have stu
 - A **state** is a mode of operation of a system in which certain specific actions are
   performed. On a state machine diagram, states are drawn as rectangles with rounded or cut
   corners. States have names and can contain other states.
-- An **event** is a change in the system or in the context around it that matters to the
-  control program. On a diagram, events are written on the arrows of the transitions between
+- An **event** (a trigger) is a change in the system or in the context around it that matters to the
+  control program. On a diagram, triggers are written on the arrows of the transitions between
   states (external transitions) or inside states, next to the entry actions (internal
   transitions). Only the events that relate to the current state or to its parent states
   take effect.
-- **Guard conditions** are additional conditions for a transition to fire. An event that
+- **Guard conditions** are additional conditions for a transition to fire. A trigger that
   has occurred leads to a transition or to actions only when the condition is true. In
   "Apiary Defence" guard conditions can only be placed on the transitions between states,
   while the HSM standard also allows guard conditions on internal transitions.
@@ -101,7 +101,7 @@ interpretation and a wrong answer.
 At this moment the bathyscaphe is in the `Underwater search::Circular search::Circling`
 state. At this point the bathyscaphe can detect buoy No. 30, because the distance between
 them becomes less than or equal to 250 and buoy No. 30 has not been detected before. This
-leads to the actions linked to the `Source detected` event: remembering the buoy's number
+leads to the actions linked to the `Source detected` trigger: remembering the buoy's number
 and its coordinates.
 
 One might think that the bathyscaphe will then move as shown in the next figure:
