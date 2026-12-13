@@ -4,6 +4,7 @@
 
 # 11. Programming autonomous systems. From the game to the real world
 
+<!-- В этом уроке "mode" употребляется несколько раз там, где могло быть употреблено "state", но это всегда в тех случаях, когда в оригинале не "состояние", а "режим" и т. п. -->
 In this module we will try to use the state machine language to program a quite real
 autonomous system. To do this, we will look at the example of a smart greenhouse that
 grows a single crop, for example tomatoes, without constant human involvement.
