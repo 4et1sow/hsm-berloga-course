@@ -197,7 +197,7 @@ in the lower right corner. It shows important descriptions and characteristics o
 that we might have missed in the game itself. But right now we are interested in the
 **Programming** button (*cd:/*), which opens the program editor of the "Stapler".
 
-![The information panel of the "Stapler" drone](images/stepler-info-panel.jpg)
+![The information panel of the "Stapler" drone](en/images/apiary-stepler-card.jpg)
 
 
 *[Slide 10]*
