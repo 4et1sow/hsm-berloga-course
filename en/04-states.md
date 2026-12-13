@@ -27,7 +27,8 @@ Defence". Let us look at the states a drone programmed this way can be in. In a 
 machine diagram, a state is drawn as a rectangle with rounded or cut corners. Each state
 has a header with its *name*. This program has four such rectangles — "`Scan`", "`Combat`",
 "`Approach`", and "`Attack`" — which are its four possible states. The initial state is marked by
-the *initial pseudostate*, a dot with an arrow, which the game shows as the entry marker: this program starts by entering the "`Scan`" state.
+the *initial pseudostate*, a dot with an arrow, which the game shows as the entry marker: 
+this program starts by entering the "`Scan`" state.
 
 Inside each of these states, you can describe the possible *events* and *commands* that
 work only in this state. For example, in the "`Scan`" state the drone searches for the enemy

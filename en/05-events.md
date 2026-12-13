@@ -73,16 +73,14 @@ the game. How big is it?
 ![The drone program that measures the field](images/stepler-field-measurement.png)
 
 To measure the size of the game field, you can combine the "`Navigation`" and "`LED`"
-(*Светодиод*) modules. The "`Navigation`" module can detect when the moving drone collides
+ modules. The "`Navigation`" module can detect when the moving drone collides
 with an obstacle or the edge of the field: at that moment, the
-"`Navigation.ObstacleCollision`" trigger (*Навигация.ВстречаСПрепятствием*) occurs.
+"`Navigation.ObstacleCollision`" trigger occurs.
 
 So you can write a program in which the drone moves up or to the right by a certain number
 of distance units, and each of the two triggers, "`Navigation.ObstacleCollision`" or
-"`Navigation.MoveCompleted`" (*Навигация.ДвижениеЗавершено*), lights the LED in its own
-color. By trying different values of the movement distance
-("`Navigation.SetCoordinateUp`" (*Навигация.ЗадатьКоординатуВверх*),
-"`Navigation.SetCoordinateRight`" (*Навигация.ЗадатьКоординатуВправо*)), you can find the
+"`Navigation.MoveCompleted`", lights the LED in its own color. By trying different values of the movement distance
+("`Navigation.SetCoordinateUp`", "`Navigation.SetCoordinateRight`"), you can find the
 exact moment when the drone hits the border of the field.
 
 To determine the exact size of the field, it is important to picture how space is organized
@@ -111,17 +109,16 @@ well: it generates an event after a given time. A timer can be used once ("set a
 5 minutes" or "turn off the oven in 10 minutes") or repeatedly ("add a drop of the solution
 to the test tube every hour").
 
-"Apiary Defence" offers three ways of using the timer, implemented in the "`Timer`" module
-(*Таймер*):
+"Apiary Defence" offers three ways of using the timer, implemented in the "`Timer`" module:
 
-- Starting the timer explicitly with the "`Timer.Start(interval)`" command
-  (*Таймер.Пуск(интервал)*), with the interval given in seconds. The timer trigger
-  "`Timer.Elapsed`" (*Таймер.Истёк*) occurs when the set time has passed. This event can
+- Starting the timer explicitly with the "`Timer.Start(interval)`" command, with the interval  
+  given in seconds. The timer trigger
+  "`Timer.Elapsed`" occurs when the set time has passed. This event can
   trigger either an external transition or an internal one, which does not change the
   state. If the event has to be repeated, the timer must be started explicitly again.
-- The "`Timer.Tick1S`" trigger (*Таймер.Тик1Секунда*), which the timer generates continuously
+- The "`Timer.Tick1S`" trigger, which the timer generates continuously
   every second; it can be handled or ignored.
-- A similar generated trigger, "`Timer.Tick`" (*Таймер.Тик*), which occurs 5 times a second,
+- A similar generated trigger, "`Timer.Tick`", which occurs 5 times a second,
   every 200 ms. This event is useful when a quick, near-instant reaction is needed.
 
 The timer can be a good tool for solving tactical problems in the game. In the previous
@@ -134,8 +131,7 @@ Using timer events, you can write a better program for the "Stapler" that keeps 
 distance to the target. To do this, you can add one more child state to the "`Combat`" state,
 in which the drone retreats from the target, and call it "`Distance`". The transitions between
 the "`Attack`" and "`Distance`" states can be set off by the "`Timer.Tick`" trigger with guard
-conditions that check the distance to the target: "`TargetAnalyser.DistanceTo`"
-(*АнализаторЦели.ДистанцияДо*) must stay within certain limits.
+conditions that check the distance to the target: "`TargetAnalyser.DistanceTo`" must stay within certain limits.
 
 This example shows that guard conditions make it possible to ignore events when the
 condition is not met. In state machine diagrams, it is convenient to combine guard

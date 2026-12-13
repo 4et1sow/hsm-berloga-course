@@ -23,12 +23,12 @@ In state machine diagrams, we most often encounter actions *on entry* to and *on
 state (in the HSM standard, *entry behavior* and *exit behavior*). Entry actions run when
 the state machine enters the state. For example, in the default program of "Apiary
 Defence", entering the "`Scan`" state calls the command with an argument
-"`Scaner.FindRivalByDistance(min)`" (*Сканер.ПоискПротивникаПоДистанции(мин)*). Exit actions
+"`Scaner.FindRivalByDistance(min)`". Exit actions
 run when the current state is replaced by another one because an event has occurred. An
 entry or exit action can consist of several commands executed one after another. Note that
 in state machine diagrams, entry ![entry](images/icon-entry.png) and exit
-![exit](images/icon-exit.png) — in the game, "`General.Entry`" (*Общие.Вход*) and
-"`General.Exit`" (*Общие.Выход*) — are not events but special technical notations that let you
+![exit](images/icon-exit.png) — in the game, "`General.Entry`" and
+"`General.Exit`" — are not events but special technical notations that let you
 perform actions when states change.
 
 ![State machine diagram of the microwave with a grill](diagrams/6/microwave.svg)
@@ -51,7 +51,7 @@ the "`Door open`" state, the lamp is turned on and off.
 
 A state machine diagram also lets you describe actions that run when events occur.
 Actions can be performed on internal transitions, which are described inside states, for
-example, on the "`Navigation.MoveCompleted`" trigger (*Навигация.ДвижениеЗавершено*)
+example, on the "`Navigation.MoveCompleted`" trigger
 ![Navigation.MoveCompleted](images/icon-movement-done.png). The actions on an event can
 also consist of a sequence of several commands.
 
@@ -61,7 +61,7 @@ reset, a certain relative coordinate is set (150 units up), and the movement to 
 coordinates starts. If this movement is completed, that is, the internal transition on the
 corresponding trigger fires, the action on the trigger is performed: the drone lights the green
 LED. If, however, the drone collides with an obstacle, the external transition on the
-"`Navigation.ObstacleCollision`" trigger (*Навигация.ВстречаСПрепятствием*) fires, and the drone
+"`Navigation.ObstacleCollision`" trigger fires, and the drone
 goes to the "`Drive to base`" state, in which it returns home, and the action on the trigger no
 longer happens.
 
@@ -91,8 +91,7 @@ a target is acquired and turns off when the target is lost or destroyed.
 To write this program, you need to break the movement along a rectangle into a sequence of
 four basic movements, for example, forward, right, down, left. Each of these movements can
 have its own state, and the movement itself is done by the commands of the "`Navigation`"
-module: "`Navigation.SetCoordinate…`" (*Навигация.ЗадатьКоординату…*) and
-"`Navigation.MoveToCoordinates`" (*Навигация.ДвигатьсяПоКоординатам*). The sign that a
+module: "`Navigation.SetCoordinate…`" and "`Navigation.MoveToCoordinates`". The sign that a
 movement is over, and so that the state must change, is the "`Navigation.MoveCompleted`"
 trigger.
 
@@ -127,9 +126,8 @@ raise events, for example, when the drone's movement is completed or when the dr
 with an obstacle. The module also contains commands for resetting or setting coordinates,
 for starting a movement towards a particular goal, or for stopping it. Besides, the
 "`Navigation`" module can be described by a set of parameters. Some of them can be used directly 
-in the program (for example, the last distance traveled, "`LastMoveDistance`"
-(*ПоследняяДистанция*), or the speed of the drone, "`Speed`" (*Скорость*)), while others are 
-internal parameters or constants of the drone (for example, its dimensions, which 
+in the program (for example, the last distance traveled, "`LastMoveDistance`", or the speed of the drone, 
+"`Speed`"), while others are internal parameters or constants of the drone (for example, its dimensions, which 
 have to be taken into account when you create movement programs).
 
 An example of using the "`Navigation`" module is a program in which the "Autoborder" drives
@@ -174,8 +172,8 @@ objects, and by changing the variables of the module objects.
 An important part of object-oriented programming is a hierarchy, which makes it possible
 to single out general categories and to group similar types of objects. If you look closely
 at the set of available commands and events of the drone modules, you can see how similar
-the weapon modules ("`Weapon`" (*Оружие*) and "`MassWeapon`" (*ОружиеМассовое*)) or the modules
-of the drones' special abilities ("`Repair`" (*Починка*) and "`Overdrive`" (*Форсаж*)) are:
+the weapon modules ("`Weapon`" and "`MassWeapon`") or the modules
+of the drones' special abilities ("`Repair`" and "`Overdrive`") are:
 these groups of modules could be combined into more general categories. In object-oriented
 programming, this is called *inheritance*.
 

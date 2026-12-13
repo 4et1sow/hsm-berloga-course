@@ -7,7 +7,7 @@
 In this module, we will apply our knowledge of the HSM language to solve a difficult
 practical problem. In the game "Apiary Defence" you can not only play through more and more
 difficult levels with waves of enemy drones but also experiment and practice on a special
-level, the "Polygon" (*Полигон*).
+level, the "Polygon".
 
 ## The "Polygon" level
 
@@ -86,7 +86,7 @@ the allied drones, marking and counting them, and then blinking the LED the requ
 Did everything work out? We suggest that you do not leave this problem right away but test
 the program: try placing the "Stapler" and "Autoborder" drones on the field in different
 ways, including cases where the distance is greater than the detection range of the "`Scaner`" module
-(*Сканер*) of the "Autoborder". Another interesting test is to use very few "Staplers" (one
+of the "Autoborder". Another interesting test is to use very few "Staplers" (one
 or even none) and very many — dozens.
 
 If your program (perhaps with some additions) works under all initial conditions,
