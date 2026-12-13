@@ -95,7 +95,7 @@ There are two ways to run the assessment.
 - *Assessment on the "Polygon"*. The participants use the "Polygon" level not only to study
   the enemy drones but also to simulate their behavior. Pro: you can check whether the
   hypotheses are correct. Con: the participants' answers will be more predictable, because
-  they will be tempted to take the default program as a basis, the default name `State` may
+  they will be tempted to take the default program as a basis, the default name "`State`" may
   be used instead of meaningful state names, and so on.
 
 The interpretation of the assessment aims to understand how well a participant has
