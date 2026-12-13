@@ -85,7 +85,7 @@ the allied drones, marking and counting them, and then blinking the LED the requ
 
 Did everything work out? We suggest that you do not leave this problem right away but test
 the program: try placing the "Stapler" and "Autoborder" drones on the field in different
-ways, including cases where the distance is greater than the detection range of the `Scaner` module
+ways, including cases where the distance is greater than the detection range of the "`Scaner`" module
 (*Сканер*) of the "Autoborder". Another interesting test is to use very few "Staplers" (one
 or even none) and very many — dozens.
 
