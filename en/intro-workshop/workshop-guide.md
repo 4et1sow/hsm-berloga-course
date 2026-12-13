@@ -6,7 +6,8 @@
 
 ## Lesson description
 
-This script of a 90-minute lesson for school students in grades 5–8 helps them build a first understanding of autonomous control in practice. The students learn the basics of
+This script of a 90-minute lesson for school students in grades 5–8 helps them build a first understanding 
+of autonomous control in practice. The students learn the basics of
 event-driven programming through the video game "Berloga: Apiary Defence", where they
 have to help the bears defend themselves against cyber-insects.
 
@@ -39,7 +40,7 @@ To run the lesson, you need:
     - operating system: Windows or Linux
 
 2.  The video game "Berloga: Apiary Defence" installed on the computer. You can download the
-    game at [https://platform.kruzhok.org/apiary](https://platform.kruzhok.org/apiary) *(content in Russian)*
+    game at [https://platform.kruzhok.org/apiary-en](https://platform.kruzhok.org/apiary-en).
 
 3.  A personal computer for the teacher and a projector
 
@@ -88,9 +89,8 @@ programmer made a mistake in the code of the cyber-insects, and now they attack 
 steal the precious energy honey. We need to help the bears fight off the attacks by
 programming agricultural drones.
 
-The game has different characters; today we will play as the strong, armored Beekeeper
-(*ПАСЕЧНИК*). Press the **Play** button (*ИГРАТЬ*) and then choose the "Tutorial" level
-(*Обучающий уровень*).
+The game has different characters; today we will play as the strong, armored Beekeeper. Press the **Play** button 
+and then choose the "Tutorial" level.
 
 *[Slide 3]*
 
@@ -152,9 +152,8 @@ the Tactician and the Programmer.
 >     placed differently. To do this, press the corresponding button ![restart
 >     wave](images/icon-restart-wave.png) (the curved arrow).
 >
-> 2.  When placing the drones, they can take into account the visibility (*ВИДИМОСТЬ*) and
->     action (*ДЕЙСТВИЕ*) zones during combat (they are shown when you click a drone during
->     combat)
+> 2.  When placing the drones, they can take into account the visibility and
+>     action zones during combat (they are shown when you click a drone during combat)
 >
 > 3.  They can use special buttons that help in combat:
 >
@@ -200,7 +199,6 @@ that we might have missed in the game itself. But right now we are interested in
 
 ![The information panel of the "Stapler" drone](images/stepler-info-panel.jpg)
 
-*Labels:* **ДЕЙСТВИЕ** — weapon action area; **Степлер** — "Stapler"; **ОЗ** — health; **Программа: СТЕПЛЕР** — Program: STAPLER; **cd:/** — programming button; **На максимум** — To the max (removes the safe pressure limiter of the compressor and significantly increases the drone’s rate of fire).
 
 *[Slide 10]*
 
@@ -214,14 +212,13 @@ program is shown here seem unusual to you? What looks unfamiliar?
 In the world of Berloga, systems are programmed in a special language: the language of
 state machines. Each rectangle with rounded corners is a particular state of the drone.
 States describe the behavior of the unit: a "mode of operation" in which only certain
-actions are performed. The default program of the "Stapler" has four states: `Scan`, in
-which it searches for a target, and the composite state `Combat`, which contains two more
-nested states, `Approach` and `Attack`.
+actions are performed. The default program of the "Stapler" has four states: "`Scan`", in
+which it searches for a target, and the composite state "`Combat`", which contains two more
+nested states, "`Approach`" and "`Attack`".
 
 For the "Stapler" to move from one state to another, some event must occur. In the editor,
 these events are shown as yellow frames on the arrows. For example, the transition from the
-`Scan` state to the `Approach` state happens when the `Scaner.TargetAcquired` event
-(*Сканер.ЦельПолучена*) occurs.
+"`Scan`" state to the "`Approach`" state happens when the `Scaner.TargetAcquired` trigger occurs.
 
 Let's take a closer look at the editor interface so that we can change the program on our
 own.
@@ -247,35 +244,34 @@ Now let's try to edit the program so that the "Stapler" keeps its distance from 
 
 1.  Create a new state in which the drone will retreat
 
-2.  Using the pop-up menu (press and hold the state), rename it to `Distance`, and then drag
-    it into the `Combat` state, since the drone will have to retreat during combat
+2.  Using the pop-up menu (press and hold the state), rename it to "`Distance`", and then drag
+    it into the "`Combat`" state, since the drone will have to retreat during combat.
 
-3.  Now add an event and a command that make the drone retreat from the target
+3.  Now add an event and a command that make the drone retreat from the target.
 
-4.  First choose the event that will trigger the actions of the drone: in the `General`
-    module (*Общие*), the `Entry` event (*Вход*) fires every time the drone enters this
-    state
+4.  First choose the event that will trigger the actions of the drone: in the "`General`"
+    module, the `Entry` event fires every time the drone enters this
+    state.
 
-5.  Choose the command that will be executed on this triggering event: `MoveFromTarget`
-    (*ДвигатьсяОтЦели*) of the `Navigation` module (*МодульДвижения*). The `Distance` state
-    now means that the drone moves away from the target
+5.  Choose the command that will be executed on this trigger: "`MoveFromTarget`"
+    of the "`Navigation`" module. The "`Distance`" state
+    now means that the drone moves away from the target.
 
-6.  Drag the plus sign to draw a transition arrow from the `Attack` state to the `Distance`
+6.  Drag the plus sign to draw a transition arrow from the "`Attack`" state to the "`Distance`"
     state
 
 7.  Select the transition arrow (it turns yellow) and press the **Edit** button
-    (*Редактировать*) to choose a suitable event. When the other modules offer no
-    ready-made events, it is convenient to use an event of the `Timer` module (*Таймер*).
+    to choose a suitable event. When the other modules offer no
+    ready-made events, it is convenient to use an event of the "`Timer`" module.
 
-    In the `Timer` module, choose the `Tick` event (*Тик*), which fires 5 times per second.
-    Set the condition (*Условие*) under which the event will change the state.
+    In the "`Timer`" module, choose the "`Tick`" event, which fires 5 times per second.
+    Set the condition under which the event will change the state.
 
-    In the `TargetAnalyser` module (*АнализаторЦели*), choose the value `DistanceTo`
-    (*ДистанцияДоЦели*) ≤ 20, i.e. when the enemy is no more than 2 cells away from the
-    drone
+    In the "`TargetAnalyser`" module, choose the value"`DistanceTo`" ≤ 20, 
+i.e. when the enemy is no more than 2 cells away from the drone.
 
 8.  After that, create the reverse transition: if your drone has moved too far away
-    (> 25), return it to the `Attack` state
+    (> 25), return it to the "`Attack`" state
 
 9.  Save the program so that you can change it later and apply it to other "Staplers".
     Give the program a new name so that you don't lose it later
