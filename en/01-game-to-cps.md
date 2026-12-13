@@ -6,7 +6,7 @@
 
 This online course is about programming autonomous systems, drawing on the video game
 [*"Apiary Defence"*](https://platform.kruzhok.org/apiary) on the
-[*Berloga*](https://platform.kruzhok.org) platform (both in Russian) — though not exclusively. 
+[*Berloga*](https://platform.kruzhok.org/apiary-en) platform (both in Russian) — though not exclusively. 
 The course lets you take the very first steps in programming and, by the end, get to working
 with cyber-physical systems. Our special approach to teaching programming is built on three
 principles:
@@ -232,7 +232,7 @@ State machine diagrams are a good place to start learning programming for severa
     systems.
 
 As we start learning state machines, we rely on [*the Berloga National Cyber-Physical
-Platform*](https://platform.kruzhok.org/) *(content in Russian)*, a nationwide Russian project that
+Platform*](https://platform.kruzhok.org/apiary-en) *(content in Russian)*, a nationwide Russian project that
 aims to involve school students in technology education. The platform includes four
 components:
 

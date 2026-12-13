@@ -15,7 +15,7 @@ talk about in this module of the course.
 ![The Berloga National Cyber-Physical Platform](images/berloga-platform.png)
 
 The game "Apiary Defence" is part of a public–state initiative, [*the Berloga National
-Cyber-Physical Platform*](https://platform.kruzhok.org/) *(content in Russian)*, which aims to engage
+Cyber-Physical Platform*](https://platform.kruzhok.org/apiary-en) *(content in Russian)*, which aims to engage
 school students in new technologies and cyber-physics through *science fiction and video
 games*. Esports programming tournaments are held in "Apiary Defence". The Berloga
 platform includes many other [*educational
