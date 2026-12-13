@@ -24,12 +24,12 @@ Let's look at an example we already know: the modified "Stapler" program from [M
 3](03-apiary-defence.md). In an HSM diagram, states are connected by the arrows of
 *transitions*. Each transition is labeled with an event, shown here by two icons in a
 yellow frame. Events have names, often phrased as a completed action, for example,
-`target lost`, `timer expired`, `door_open`, and so on. The direction of the arrow shows
+"`target lost`", "`timer expired`", "`door_open`", and so on. The direction of the arrow shows
 how the state changes when this event occurs.
 
 Such transitions are called *external*: the trigger on them leads to a change of state in the
-state machine. When the `Scaner` module (*Сканер*) detects a target, the drone goes from
-the `Scan` state to the `Combat::Approach` state. A state cannot have two identical outgoing
+state machine. When the "`Scaner`" module (*Сканер*) detects a target, the drone goes from
+the "`Scan`" state to the "`Combat::Approach`" state. A state cannot have two identical outgoing
 transitions with the same event and no mutually exclusive conditions. Otherwise the
 behavior of the state machine is undefined — it is unclear which of them will fire.
 Transitions can have *guard conditions*; they are written in square brackets after the
@@ -45,7 +45,7 @@ Imagine riding a bicycle. As you ride, you have to keep correcting your position
 course: leaning to the right and to the left to keep your balance. We could make child
 states and transition between them, but it is much more concise to implement this behavior
 without changing states — with internal transitions triggered by events and the handling of
-these events. This way, one state, `Keep balance`, can describe a complex behavior.
+these events. This way, one state, "`Keep balance`", can describe a complex behavior.
 
 In a diagram, internal transitions are drawn as an trigger and the corresponding commands
 inside the state rectangle, below the entry and exit actions (they are covered in more
@@ -55,8 +55,8 @@ the triggers of internal transitions are also shown as icons in a yellow frame.
 
 A state machine diagram describes all the events the program can react to, but only the
 transitions that belong to the *current state* fire. For example, in the default "Stapler"
-program, the transition on the `Scaner.TargetAcquired` trigger (*Сканер.ЦельПолучена*) fires
-in the `Scan` state but is ignored in all the others. Note that transitions also fire for
+program, the transition on the "`Scaner.TargetAcquired`" trigger (*Сканер.ЦельПолучена*) fires
+in the "`Scan`" state but is ignored in all the others. Note that transitions also fire for
 all the *parent* states of the current state.
 
 ### Problem
@@ -66,23 +66,23 @@ A good example of working with events is the problem of measuring the game field
 the game. How big is it?
 
 > Find out the exact length of the field using a drone as a measuring instrument.
-> Hint: use the `Navigation` module (*Навигация*).
+> Hint: use the "`Navigation`" module (*Навигация*).
 
 ### Solution walkthrough
 
 ![The drone program that measures the field](images/stepler-field-measurement.png)
 
-To measure the size of the game field, you can combine the `Navigation` and `LED`
-(*Светодиод*) modules. The `Navigation` module can detect when the moving drone collides
+To measure the size of the game field, you can combine the "`Navigation`" and "`LED`"
+(*Светодиод*) modules. The "`Navigation`" module can detect when the moving drone collides
 with an obstacle or the edge of the field: at that moment, the
-`Navigation.ObstacleCollision` trigger (*Навигация.ВстречаСПрепятствием*) occurs.
+"`Navigation.ObstacleCollision`" trigger (*Навигация.ВстречаСПрепятствием*) occurs.
 
 So you can write a program in which the drone moves up or to the right by a certain number
-of distance units, and each of the two triggers, `Navigation.ObstacleCollision` or
-`Navigation.MoveCompleted` (*Навигация.ДвижениеЗавершено*), lights the LED in its own
+of distance units, and each of the two triggers, "`Navigation.ObstacleCollision`" or
+"`Navigation.MoveCompleted`" (*Навигация.ДвижениеЗавершено*), lights the LED in its own
 color. By trying different values of the movement distance
-(`Navigation.SetCoordinateUp` (*Навигация.ЗадатьКоординатуВверх*),
-`Navigation.SetCoordinateRight` (*Навигация.ЗадатьКоординатуВправо*)), you can find the
+("`Navigation.SetCoordinateUp`" (*Навигация.ЗадатьКоординатуВверх*),
+"`Navigation.SetCoordinateRight`" (*Навигация.ЗадатьКоординатуВправо*)), you can find the
 exact moment when the drone hits the border of the field.
 
 To determine the exact size of the field, it is important to picture how space is organized
@@ -99,7 +99,7 @@ movement towards all four sides, we find that the game field extends by 5 units 
 side beyond the basic grid of 150 × 150 units, so the size of the field is 160 by 160
 units.
 
-## The `Timer` module
+## The "`Timer`" module
 
 ### Problem
 > Write a program for the "Autoborder" that makes it activate its special ability
@@ -111,17 +111,17 @@ well: it generates an event after a given time. A timer can be used once ("set a
 5 minutes" or "turn off the oven in 10 minutes") or repeatedly ("add a drop of the solution
 to the test tube every hour").
 
-"Apiary Defence" offers three ways of using the timer, implemented in the `Timer` module
+"Apiary Defence" offers three ways of using the timer, implemented in the "`Timer`" module
 (*Таймер*):
 
-- Starting the timer explicitly with the `Timer.Start(interval)` command
+- Starting the timer explicitly with the "`Timer.Start(interval)`" command
   (*Таймер.Пуск(интервал)*), with the interval given in seconds. The timer trigger
-  `Timer.Elapsed` (*Таймер.Истёк*) occurs when the set time has passed. This event can
+  "`Timer.Elapsed`" (*Таймер.Истёк*) occurs when the set time has passed. This event can
   trigger either an external transition or an internal one, which does not change the
   state. If the event has to be repeated, the timer must be started explicitly again.
-- The `Timer.Tick1S` trigger (*Таймер.Тик1Секунда*), which the timer generates continuously
+- The "`Timer.Tick1S`" trigger (*Таймер.Тик1Секунда*), which the timer generates continuously
   every second; it can be handled or ignored.
-- A similar generated trigger, `Timer.Tick` (*Таймер.Тик*), which occurs 5 times a second,
+- A similar generated trigger, "`Timer.Tick`" (*Таймер.Тик*), which occurs 5 times a second,
   every 200 ms. This event is useful when a quick, near-instant reaction is needed.
 
 The timer can be a good tool for solving tactical problems in the game. In the previous
@@ -131,10 +131,10 @@ reasons is that the program we developed does not control the distance to the ta
 a drone may retreat too far.
 
 Using timer events, you can write a better program for the "Stapler" that keeps its
-distance to the target. To do this, you can add one more child state to the `Combat` state,
-in which the drone retreats from the target, and call it `Distance`. The transitions between
-the `Attack` and `Distance` states can be set off by the `Timer.Tick` trigger with guard
-conditions that check the distance to the target: `TargetAnalyser.DistanceTo`
+distance to the target. To do this, you can add one more child state to the "`Combat`" state,
+in which the drone retreats from the target, and call it "`Distance`". The transitions between
+the "`Attack`" and "`Distance`" states can be set off by the "`Timer.Tick`" trigger with guard
+conditions that check the distance to the target: "`TargetAnalyser.DistanceTo`"
 (*АнализаторЦели.ДистанцияДо*) must stay within certain limits.
 
 This example shows that guard conditions make it possible to ignore events when the
