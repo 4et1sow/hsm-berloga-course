@@ -173,9 +173,9 @@ run it in some digital system or generate code for flashing a controller.
 
 The figure shows an example of a simple diagram that describes taking a course. The diagram
 shows that a state machine can describe parallel processes that eventually lead to certain
-results (`Expelled` or `Completed`). This approach to programming is called *event-driven*,
+results (`"Expelled"` or `"Completed"`). This approach to programming is called *event-driven*,
 because the changes in the diagram are tied to the events that happen in the system
-(`CREDIT` or `FAILED`).
+(`"CREDIT"` or `"FAILED"`).
 
 A *state machine diagram* is a mathematical representation of a program based on finite
 automata. That is why this approach to programming can also be called *automata-based*.
