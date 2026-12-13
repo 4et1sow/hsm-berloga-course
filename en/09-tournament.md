@@ -36,10 +36,8 @@ on the field, make their drones work together, and so on. With smarter drones, y
 defeat the enemy with fewer drones and thus spend less energy honey during a wave on
 building new drones and replacing losses.
 
-![Energy honey and base integrity in the game interface](images/apiary-wave-honey.png)
+![Energy honey and base integrity in the game interface](images/apiary-wave-honey.jpg)
 
-*Labels:* **Волна 1/15** — Wave 1/15; **Врагов 12** — Enemies: 12; **+30** — +30 energy honey; **10** (cross) — base integrity (health): 10; 
-**100** (honeycomb) — energy honey: 100.
 
 *How do you choose the winners for such a task?* The available energy honey is shown in the
 upper left corner of the game interface, below the base integrity ("health") value. The
