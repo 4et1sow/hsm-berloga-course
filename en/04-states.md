@@ -25,28 +25,28 @@ programming is called *event-driven*.
 In the previous module, we created a program with a retreating "Stapler" in "Apiary
 Defence". Let us look at the states a drone programmed this way can be in. In a state
 machine diagram, a state is drawn as a rectangle with rounded or cut corners. Each state
-has a header with its *name*. This program has four such rectangles — `Scan`, `Combat`,
-`Approach`, and `Attack` — which are its four possible states. The initial state is marked by
+has a header with its *name*. This program has four such rectangles — "`Scan`", "`Combat`",
+"`Approach`", and "`Attack`" — which are its four possible states. The initial state is marked by
 the *initial pseudostate*, a dot with an arrow, which the game shows as the entry marker
-(*ВХОД*): this program starts by entering the `Scan` state.
+(*ВХОД*): this program starts by entering the "`Scan`" state.
 
 Inside each of these states, you can describe the possible *events* and *commands* that
-work only in this state. For example, in the `Scan` state the drone searches for the enemy
-nearest to it. If an enemy is found, the drone goes to the `Approach` state and starts
+work only in this state. For example, in the "`Scan`" state the drone searches for the enemy
+nearest to it. If an enemy is found, the drone goes to the "`Approach`" state and starts
 moving toward the enemy. As soon as the enemy enters the range of the weapon, the drone
-goes to the `Attack` state and starts attacking the enemy while retreating at the same
+goes to the "`Attack`" state and starts attacking the enemy while retreating at the same
 time, since we added this function to the original program.
 
 ![State machine diagram of a microwave with a grill](diagrams/4/microwave.svg)
 
 Let us look at another example, not from "Apiary Defence", the program of a microwave with
-a grill. This program also has four states: `Heating`, `Grilling`, `Baking`, and
-`Door open`. In this diagram, the initial state is `Heating`; right after entering it, the
-state machine goes to the `Grilling` state. If the door is opened and the corresponding
+a grill. This program also has four states: "`Heating`", "`Grilling`", "`Baking`", and
+"`Door open`". In this diagram, the initial state is "`Heating`"; right after entering it, the
+state machine goes to the "`Grilling`" state. If the door is opened and the corresponding
 trigger (`OPEN_DOOR`) occurs, the heater is switched off for safety. Note that the
-`Grilling` and `Baking` states are inside the `Heating` state; this is called a *state
-hierarchy*. It means that `Heating` is a parent (*composite*) state, and `Grilling` and
-`Baking` are its child states. When a state machine is in a child state, it is also in its
+"`Grilling`" and "`Baking`" states are inside the "`Heating`" state; this is called a *state
+hierarchy*. It means that "`Heating`" is a parent (*composite*) state, and "`Grilling`" and
+"`Baking`" are its child states. When a state machine is in a child state, it is also in its
 parent states at the same time.
 
 ## State hierarchy
@@ -54,35 +54,35 @@ parent states at the same time.
 ![Hierarchical state machine of a smart greenhouse](images/greenhouse-hsm-text.png)
 
 Let us look at one more example of a hierarchical state machine: the program of a smart
-greenhouse. The diagram describes two parent (composite) states: `Day` and `Night`. These
-states contain child states. Thus, the `Day` state contains the `Moderate` and `Hot`
-states. In the `Day` state, the greenhouse controller monitors the temperature and,
+greenhouse. The diagram describes two parent (composite) states: "`Day`" and "`Night`". These
+states contain child states. Thus, the "`Day`" state contains the "`Moderate`" and "`Hot`"
+states. In the "`Day`" state, the greenhouse controller monitors the temperature and,
 depending on the thermometer readings, transitions between the child states, each with its own
-commands: in the `Moderate` state, the window must be opened halfway and the fan turned
-off, and in the `Hot` state, the window must be opened fully and the fan turned on. In the
+commands: in the "`Moderate`" state, the window must be opened halfway and the fan turned
+off, and in the "`Hot`" state, the window must be opened fully and the fan turned on. In the
 same way, the greenhouse controller changes the child states at night, based on the
 moisture level readings.
 
 Recall that while the state machine is in a *child* state, it also remains in the *parent* state.
 Therefore, the sequence of the greenhouse controller's states may look something like this:
 
-> `Day::Moderate` → `Day::Hot` → `Day::Moderate` → `Day::Hot` → `Day::Moderate` →
-> `Night::Waiting` → `Night::Watering` → `Night::Waiting` → `Day::Moderate` → …
+> "`Day::Moderate`" → "`Day::Hot`" → "`Day::Moderate`" → "`Day::Hot`" → "`Day::Moderate`" →
+> "`Night::Waiting`" → "`Night::Watering`" → "`Night::Waiting`" → "`Day::Moderate`" → …
 
 ## Debugging
 
 When programming state machines, it is important to understand which state the system is
-in at every moment. In "Apiary Defence", you can use an indicator for this — the `LED` module
+in at every moment. In "Apiary Defence", you can use an indicator for this — the "`LED`" module
 (*Светодиод*).
 
 ### Problem
 > Change the drone's default program so that a green indicator (LED) turns on while the
-> drone is in the `Scan` state, and a red one when it transitions to the `Attack` state.
+> drone is in the "`Scan`" state, and a red one when it transitions to the "`Attack`" state.
 
 ### Solution walkthrough
-To do this, on entering the state, run the `TurnOn()` command (*Включить()*) of the `LED`
+To do this, on entering the state, run the "`TurnOn()`" command (*Включить()*) of the "`LED`"
 module, choosing the desired color as its parameter. And on exiting the state, run the
-`TurnOff()` command (*Выключить()*) of the `LED` module. Do not forget to turn the LED off,
+"`TurnOff()`" command (*Выключить()*) of the "`LED`" module. Do not forget to turn the LED off,
 so that the program works correctly! The figure shows how tracking a drone's state with
 LEDs of special colors can look in the game.
 
@@ -104,7 +104,7 @@ of the most fundamental relations in programming — between "what it is" and "h
 works" — which E. Dijkstra, one of the founders of computer science, called *"an oscillation
 between 'representation' and 'what it stands for'"*. The name of a variable or of a state
 in a state machine, together with the meaning behind it, is the simplest *model* of the
-reality that the programmer hides behind this name. Thus, the state name `Scan` or `Day`
+reality that the programmer hides behind this name. Thus, the state name "`Scan`" or "`Day`"
 implies a certain behavior of a virtual or real system while it is in this state.
 
 In a state machine, names must be *unique* at each level of the hierarchy. This is not just
@@ -140,9 +140,9 @@ in the real or virtual world, the *process of controlling* the drone, and then t
 out some meaningful part of it. This part will become a named state. Different bases can
 be used for singling out states, for example:
 
-- a state is an internal quality of the drone (`hit`, `repaired`, etc.);
-- a state is the current actions of the drone (`scan`, `combat`);
-- a state is the drone's orientation toward something in the future (`waiting`, `ready`);
+- a state is an internal quality of the drone (`"hit"`, `"repaired"`, etc.);
+- a state is the current actions of the drone (`"scan"`, `"combat"`);
+- a state is the drone's orientation toward something in the future (`"waiting"`, `"ready"`);
 - and others.
 
 Whatever approach is chosen, we, as programmers, must be sure that when the drone's state
