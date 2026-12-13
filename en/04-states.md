@@ -27,8 +27,7 @@ Defence". Let us look at the states a drone programmed this way can be in. In a 
 machine diagram, a state is drawn as a rectangle with rounded or cut corners. Each state
 has a header with its *name*. This program has four such rectangles — "`Scan`", "`Combat`",
 "`Approach`", and "`Attack`" — which are its four possible states. The initial state is marked by
-the *initial pseudostate*, a dot with an arrow, which the game shows as the entry marker
-(*ВХОД*): this program starts by entering the "`Scan`" state.
+the *initial pseudostate*, a dot with an arrow, which the game shows as the entry marker: this program starts by entering the "`Scan`" state.
 
 Inside each of these states, you can describe the possible *events* and *commands* that
 work only in this state. For example, in the "`Scan`" state the drone searches for the enemy
@@ -72,17 +71,16 @@ Therefore, the sequence of the greenhouse controller's states may look something
 ## Debugging
 
 When programming state machines, it is important to understand which state the system is
-in at every moment. In "Apiary Defence", you can use an indicator for this — the "`LED`" module
-(*Светодиод*).
+in at every moment. In "Apiary Defence", you can use an indicator for this — the "`LED`" module.
 
 ### Problem
 > Change the drone's default program so that a green indicator (LED) turns on while the
 > drone is in the "`Scan`" state, and a red one when it transitions to the "`Attack`" state.
 
 ### Solution walkthrough
-To do this, on entering the state, run the "`TurnOn()`" command (*Включить()*) of the "`LED`"
+To do this, on entering the state, run the "`TurnOn()`" command of the "`LED`"
 module, choosing the desired color as its parameter. And on exiting the state, run the
-"`TurnOff()`" command (*Выключить()*) of the "`LED`" module. Do not forget to turn the LED off,
+"`TurnOff()`" command of the "`LED`" module. Do not forget to turn the LED off,
 so that the program works correctly! The figure shows how tracking a drone's state with
 LEDs of special colors can look in the game.
 
@@ -110,7 +108,7 @@ implies a certain behavior of a virtual or real system while it is in this state
 In a state machine, names must be *unique* at each level of the hierarchy. This is not just
 a requirement of the standard; it is a way to keep the program clear, to be able to
 understand the logic of its work at a glance. That is why in "Apiary Defence" we strongly
-recommend renaming newly created states from the default "State" (*Состояние*) to the name
+recommend renaming newly created states from the default "State" to the name
 that best describes the drone's work in the new state.
 
 ## Notes for the teacher
