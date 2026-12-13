@@ -54,11 +54,10 @@ and ПНСТ 983-2024 (the index of English equivalents), as in the English vers
 - **Game modules.** The game is Russian-only. Its modules, events, commands and parameters
   are named by the English identifiers of the game developers' table (current names), e.g.
   `Scaner.TargetAcquired`, `Navigation.MoveFromTarget()`, `Timer.Tick1S`,
-  `TargetAnalyser.DistanceTo`, `General` / `Entry`; the label shown on the screen follows in
-  parentheses at its first mention in each module: `Timer.Elapsed` (*Таймер.Истёк*). When the
-  Russian text or a screenshot shows an older label («Сенсор», «МодульДвижения»,
-  «ДистанцияДоЦели»), the current English identifier is used with the label as shown. The
-  game's own interface labels on the screenshots stay Russian, e.g. the entry marker «ВХОД».
+  `TargetAnalyser.DistanceTo`, `General` / `Entry`. When the Russian text or a screenshot
+  shows an older label («Сенсор», «МодульДвижения», «ДистанцияДоЦели»), the current English
+  identifier is used. The game's own interface labels on the screenshots stay Russian, e.g.
+  the entry marker «ВХОД».
 - **Names.** The states, events and actions have the English names of `diagrams/*.graphml`
   and of the relabelled figures; the microwave and the smart greenhouse use the same names
   as the English `hsm-arduino-course`.
