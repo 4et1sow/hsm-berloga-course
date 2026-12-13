@@ -63,7 +63,7 @@ During the game, you will have to switch between these two positions and synchro
 work. Let us see what this looks like with an example.
 
 ### Problem
-> Complete the "Tutorial" level (*Обучающий*) using only "Stapler" drones (*Степлер*). The
+> Complete the "Tutorial" level using only "Stapler" drones. The
 > Tactician and the Programmer will focus on different things: the *Tactician* needs not
 > only to complete the level but also to figure out the strengths and weaknesses of the
 > "Stapler" and how it could be used more effectively in battle. At the first stage, the
