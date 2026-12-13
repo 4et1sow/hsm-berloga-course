@@ -22,23 +22,23 @@ actions in the program that is convenient, concise, and best suited to the probl
 In state machine diagrams, we most often encounter actions *on entry* to and *on exit* from a
 state (in the HSM standard, *entry behavior* and *exit behavior*). Entry actions run when
 the state machine enters the state. For example, in the default program of "Apiary
-Defence", entering the `Scan` state calls the command with an argument
-`Scaner.FindRivalByDistance(min)` (*Сканер.ПоискПротивникаПоДистанции(мин)*). Exit actions
+Defence", entering the "`Scan`" state calls the command with an argument
+"`Scaner.FindRivalByDistance(min)`" (*Сканер.ПоискПротивникаПоДистанции(мин)*). Exit actions
 run when the current state is replaced by another one because an event has occurred. An
 entry or exit action can consist of several commands executed one after another. Note that
 in state machine diagrams, entry ![entry](images/icon-entry.png) and exit
-![exit](images/icon-exit.png) — in the game, `General.Entry` (*Общие.Вход*) and
-`General.Exit` (*Общие.Выход*) — are not events but special technical notations that let you
+![exit](images/icon-exit.png) — in the game, "`General.Entry`" (*Общие.Вход*) and
+"`General.Exit`" (*Общие.Выход*) — are not events but special technical notations that let you
 perform actions when states change.
 
 ![State machine diagram of the microwave with a grill](diagrams/6/microwave.svg)
 
 The diagram of the microwave with a grill, which we already know, also shows commands
-executed on entry to and exit from states. Here the text strings `entry/` and `exit/`
+executed on entry to and exit from states. Here the text strings "`entry/`" and "`exit/`"
 define the entry and exit actions, and the commands are written in C. On entry to the
-`Heating` state, the statement `heater_on();` is executed, which turns the heater on, and on
+"`Heating`" state, the statement "`heater_on();`" is executed, which turns the heater on, and on
 exit from this state the heater is turned off. In the same way, on entry to and exit from
-the `Door open` state, the lamp is turned on and off.
+the "`Door open`" state, the lamp is turned on and off.
 
 ### Problem
 
@@ -51,7 +51,7 @@ the `Door open` state, the lamp is turned on and off.
 
 A state machine diagram also lets you describe actions that run when events occur.
 Actions can be performed on internal transitions, which are described inside states, for
-example, on the `Navigation.MoveCompleted` trigger (*Навигация.ДвижениеЗавершено*)
+example, on the "`Navigation.MoveCompleted`" trigger (*Навигация.ДвижениеЗавершено*)
 ![Navigation.MoveCompleted](images/icon-movement-done.png). The actions on an event can
 also consist of a sequence of several commands.
 
@@ -61,8 +61,8 @@ reset, a certain relative coordinate is set (150 units up), and the movement to 
 coordinates starts. If this movement is completed, that is, the internal transition on the
 corresponding trigger fires, the action on the trigger is performed: the drone lights the green
 LED. If, however, the drone collides with an obstacle, the external transition on the
-`Navigation.ObstacleCollision` trigger (*Навигация.ВстречаСПрепятствием*) fires, and the drone
-goes to the `Drive to base` state, in which it returns home, and the action on the trigger no
+"`Navigation.ObstacleCollision`" trigger (*Навигация.ВстречаСПрепятствием*) fires, and the drone
+goes to the "`Drive to base`" state, in which it returns home, and the action on the trigger no
 longer happens.
 
 In state machine diagrams, you can also describe actions performed on *external*
@@ -70,7 +70,7 @@ transitions when triggers occur. Such actions are drawn on the transition arrows
 triggers and guard conditions.
 
 Let's look at two "Stapler" programs in "Apiary Defence". In the first program (a), the
-"Stapler" turns on the red LED on entry to the `Combat` state and turns it off on exit.
+"Stapler" turns on the red LED on entry to the "`Combat`" state and turns it off on exit.
 
 ![Actions on entry to and exit from a state](images/stepler-led-entry-exit.png)
 
@@ -90,10 +90,10 @@ a target is acquired and turns off when the target is lost or destroyed.
 
 To write this program, you need to break the movement along a rectangle into a sequence of
 four basic movements, for example, forward, right, down, left. Each of these movements can
-have its own state, and the movement itself is done by the commands of the `Navigation`
-module: `Navigation.SetCoordinate…` (*Навигация.ЗадатьКоординату…*) and
-`Navigation.MoveToCoordinates` (*Навигация.ДвигатьсяПоКоординатам*). The sign that a
-movement is over, and so that the state must change, is the `Navigation.MoveCompleted`
+have its own state, and the movement itself is done by the commands of the "`Navigation`"
+module: "`Navigation.SetCoordinate…`" (*Навигация.ЗадатьКоординату…*) and
+"`Navigation.MoveToCoordinates`" (*Навигация.ДвигатьсяПоКоординатам*). The sign that a
+movement is over, and so that the state must change, is the "`Navigation.MoveCompleted`"
 trigger.
 
 Now let's return to the objects in "Apiary Defence". The game recreates a virtual environment 
@@ -122,17 +122,17 @@ program as *module objects*.
 
 ![The Navigation module: events, commands, and parameters](images/navigation-module.png)
 
-Let's look at the `Navigation` module of the drones in "Apiary Defence". This module can
+Let's look at the "`Navigation`" module of the drones in "Apiary Defence". This module can
 raise events, for example, when the drone's movement is completed or when the drone collides
 with an obstacle. The module also contains commands for resetting or setting coordinates,
 for starting a movement towards a particular goal, or for stopping it. Besides, the
-`Navigation` module can be described by a set of parameters. Some of them can be used directly 
-in the program (for example, the last distance traveled, `LastMoveDistance`
-(*ПоследняяДистанция*), or the speed of the drone, `Speed` (*Скорость*)), while others are 
+"`Navigation`" module can be described by a set of parameters. Some of them can be used directly 
+in the program (for example, the last distance traveled, "`LastMoveDistance`"
+(*ПоследняяДистанция*), or the speed of the drone, "`Speed`" (*Скорость*)), while others are 
 internal parameters or constants of the drone (for example, its dimensions, which 
 have to be taken into account when you create movement programs).
 
-An example of using the `Navigation` module is a program in which the "Autoborder" drives
+An example of using the "`Navigation`" module is a program in which the "Autoborder" drives
 forward a given number of cells, for example, at the very beginning of a wave, or more
 complex tactical programs in which the "Autoborder" has to move along a special path to
 attract the attention of the enemy drones.
@@ -174,15 +174,15 @@ objects, and by changing the variables of the module objects.
 An important part of object-oriented programming is a hierarchy, which makes it possible
 to single out general categories and to group similar types of objects. If you look closely
 at the set of available commands and events of the drone modules, you can see how similar
-the weapon modules (`Weapon` (*Оружие*) and `MassWeapon` (*ОружиеМассовое*)) or the modules
-of the drones' special abilities (`Repair` (*Починка*) and `Overdrive` (*Форсаж*)) are:
+the weapon modules ("`Weapon`" (*Оружие*) and "`MassWeapon`" (*ОружиеМассовое*)) or the modules
+of the drones' special abilities ("`Repair`" (*Починка*) and "`Overdrive`" (*Форсаж*)) are:
 these groups of modules could be combined into more general categories. In object-oriented
 programming, this is called *inheritance*.
 
 Student-drawn schemes are very important for revealing the *method* of modeling being used.
 We recommend not using the ready-made schemes we have looked at above,
 but giving the students a task: to draw a diagram of a drone’s structure, to mark the modules used in
-the programs (not only `Navigation`, but others too), and so on. This makes it possible to
+the programs (not only "`Navigation`", but others too), and so on. This makes it possible to
 understand and discuss object-oriented programming as a method, as one of the approaches to
 representing reality in a program, to discuss where this method can be applied, and to discover
 its limitations.
