@@ -64,7 +64,7 @@ or 1, night or day. Reaching a threshold in the control system can be linked to 
 ![Transition between the "Day" and "Night" states](images/greenhouse-hsm-day-night.png)
 
 In a state machine diagram, such a transition linked to reaching a threshold value can
-connect the `Night` and `Day` states. Note that a timer event is used here: it fires every
+connect the "`Night`" and "`Day`" states. Note that a timer event is used here: it fires every
 30 minutes, and each time the light level is checked and compared with the threshold
 value.
 
@@ -82,7 +82,7 @@ or left as separate pulses. The control process graph is continuous too, but it 
 certain positive and negative values at the moments of the control actions.
 
 The work of such a control system can be represented as a state machine, which is depicted 
-on the right side of the graph. The absence of control actions corresponds to the `Continue`
+on the right side of the graph. The absence of control actions corresponds to the "`Continue`"
 state, from which the machine can go to the states for turning right and left. It turns
 out that a state machine is a control process *folded in time*. And vice versa — if you
 wish, you can unfold a state machine in time as a control process.
@@ -94,7 +94,7 @@ scheme.
 
 ![Cyclogram of the smart greenhouse](images/greenhouse-cyclogram.png)
 
-The state machine starts in the `Night::Waiting` state; you can trace how the states
+The state machine starts in the "`Night::Waiting`" state; you can trace how the states
 change over time as the events on the transitions between the states occur. Such a graph
 of how the states or operating modes of a system change over time is called a *cyclogram*
 (a kind of timing diagram). For example, flight cyclograms are used in the space industry
