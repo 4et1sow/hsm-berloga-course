@@ -69,7 +69,7 @@ signals of hydroacoustic buoys. The buoys let the bathyscaphe find its way and d
 next target point. Our map shows the part of the route that the bathyscaphe has already
 covered. The current position of the bathyscaphe is shown on the map as point S, and the
 state machine diagram shows the state it is in at this moment:
-`Underwater search::Moving to bearing`. You need to continue the bathyscaphe's movement and
+"`Underwater search::Moving to bearing`". You need to continue the bathyscaphe's movement and
 answer the question: what message will the bathyscaphe transmit to the surface?
 
 ![State machine diagram of the bathyscaphe](images/bathyscaphe-hsm.png)
@@ -98,10 +98,10 @@ interpretation and a wrong answer.
 
 ![The bathyscaphe's path until it detects buoy No. 30](images/submarine-1.png)
 
-At this moment the bathyscaphe is in the `Underwater search::Circular search::Circling`
+At this moment the bathyscaphe is in the "`Underwater search::Circular search::Circling`"
 state. At this point the bathyscaphe can detect buoy No. 30, because the distance between
 them becomes less than or equal to 250 and buoy No. 30 has not been detected before. This
-leads to the actions linked to the `Source detected` trigger: remembering the buoy's number
+leads to the actions linked to the "`Source detected`" trigger: remembering the buoy's number
 and its coordinates.
 
 One might think that the bathyscaphe will then move as shown in the next figure:
@@ -109,7 +109,7 @@ One might think that the bathyscaphe will then move as shown in the next figure:
 ![A false solution](images/submarine-false.png)
 
 That is, the bathyscaphe will complete the full circle and go to the
-`Underwater search::Moving to bearing` state. Following its further movement, one might
+"`Underwater search::Moving to bearing`" state. Following its further movement, one might
 expect the bathyscaphe to find treasure "V". However, this is the *wrong answer*.
 
 Having detected buoy No. 30, the bathyscaphe goes on moving in a circle, because it has to
@@ -123,7 +123,7 @@ either, the internal transition with the guard condition fires again, and this t
 coordinates of this buoy are stored as the target.
 
 As a result, the bathyscaphe completes the circle, starts a new one and, on receiving the
-signal from buoy No. 5 again, goes to `Underwater search::Moving to bearing`, which leads it
+signal from buoy No. 5 again, goes to "`Underwater search::Moving to bearing`", which leads it
 to treasure "G" — this is the *correct answer*.
 
 ![The final path of the bathyscaphe](images/submarine-final.png)
