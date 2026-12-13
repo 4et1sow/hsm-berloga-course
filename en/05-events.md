@@ -99,7 +99,7 @@ movement towards all four sides, we find that the game field extends by 5 units 
 side beyond the basic grid of 150 × 150 units, so the size of the field is 160 by 160
 units.
 
-## The "`Timer`" module
+## The "Timer" module
 
 ### Problem
 > Write a program for the "Autoborder" that makes it activate its special ability
