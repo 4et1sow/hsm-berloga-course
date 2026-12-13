@@ -16,7 +16,7 @@ program the complex behavior of an autonomous system in an environment that is n
 in advance.
 
 In this course "events" which lead to the change of state - related to occuring transition - 
-are called "triggers", folowwing the naming rules in UML 2.5.1.
+are called "triggers", following the naming rules in UML 2.5.1.
 
 ![The program of the retreating "Stapler"](images/stepler-program-retreat.png)
 
