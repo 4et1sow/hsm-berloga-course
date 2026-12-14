@@ -47,7 +47,7 @@ and ПНСТ 983-2024 (the index of English equivalents), as in the English vers
   Programmer.
 - **Drones and levels.** The drone types, including the enemy insectobots, are capitalized
   and quoted: "Stapler", "Autoborder", "Smoker", "Generator", "Ant", "Bombardier Beetle",
-  "Wasp", "Rhino", "Decoy Drone"; so are the levels: the "Polygon", the "Tutorial" and
+  "Wasp", "Rhino", "Decoy Drone"; so are the levels: the "Training Arena", the "Tutorial" and
   "Endless" levels.
 - **Transitions.** External, internal and local *transitions*; an event triggers a
   transition (never "internal event" for an internal transition).
