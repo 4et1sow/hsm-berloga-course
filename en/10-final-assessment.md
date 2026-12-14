@@ -15,7 +15,7 @@ Let us check how well you have mastered event-driven programming and state machi
 diagrams. In this module we offer you the final task: *explore the behavior of an enemy
 drone (for example, the "Ant") and describe its logic as a state machine diagram.*
 
-![The "Ant" on the "Training Arena" level](images/apiary-ant.jpg)
+![The "Ant" on the "Training Arena"](images/apiary-ant.jpg)
 
 You need to draw the state machine diagram that controls the enemy drone. We suggest using
 the same modules that you use when programming your own drones. After all, [Pasha Burov
@@ -28,7 +28,7 @@ in many fields. We will have to take the position of a research engineer, becaus
 to gain knowledge about the system and how it is built.
 
 To solve the task, you will need to carry out a number of observations and experiments on
-the "Training Arena" level: what the basic logic of the "Ant" is, and how it behaves when it
+the "Training Arena": what the basic logic of the "Ant" is, and how it behaves when it
 detects enemies (which are now your drones). Once you have developed a prototype program,
 you can even simulate the behavior of the enemy drone with your own drone by loading the
 corresponding program into it.
@@ -51,7 +51,7 @@ number of research questions about the actions of the "Ant", for example:
   differ when it meets drones of different types?
 
 To get answers to these questions, you will probably need to carry out experiments on the
-"Training Arena" level.
+"Training Arena".
 
 Once we have recorded the regularities in the behavior of the "Ant" drone, we can move on
 the second stage: picking out the key entities and relations of the state
@@ -71,14 +71,14 @@ naming the states and using the modules — commands and events — of "Apiary D
 
 ![The "Ant" diagram](images/ant-handmade-diagram.jpg)
 
-You can also use the "Training Arena" level to simulate the "Ant" state machine loaded into an
+You can also use the "Training Arena" to simulate the "Ant" state machine loaded into an
 "Autoborder" and thus verify how accurate the proposed solution is.
 
 Having figured out the "Ant", you can answer the question of how the state machine diagram
 of the basic enemy drone differs from the diagrams of other drones with more sophisticated
 tactics that you met on the hard levels of the game. Different kinds of drones (the
 "Bombardier Beetle", the "Wasp", or the "Rhino") and their special tactics (the
-"destroyer", the "hunter", the "ram") can also be chosen on the "Training Arena" level. You can
+"destroyer", the "hunter", the "ram") can also be chosen on the "Training Arena". You can
 try to reconstruct their state machines too, to understand exactly how they differ.
 
 ## Notes for the teacher
@@ -92,7 +92,7 @@ There are two ways to run the assessment.
   sheet of paper, a flip chart, or a board. Pro: wide possibilities, the imagination is not
   limited by the interface. Con: there is no way to test the program in action, only to
   discuss the diagrams.
-- *Assessment on the "Training Arena"*. The participants use the "Training Arena" level not only to study
+- *Assessment on the "Training Arena"*. The participants use the "Training Arena" not only to study
   the enemy drones but also to simulate their behavior. Pro: you can check whether the
   hypotheses are correct. Con: the participants' answers will be more predictable, because
   they will be tempted to take the default program as a basis, the default name "`State`" may
