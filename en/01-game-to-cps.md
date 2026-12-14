@@ -22,44 +22,44 @@ principles:
     used anywhere afterward. We take the technologies that professionals in industry really
     use to [*create smart systems*](https://www.state-machine.com/psicc2) and even [*Mars rovers*](https://embeddedonlineconference.com/session/Mars_Perseverance_Software).
 
-Programming is a part of *control*. People do not usually talk about it, but it is essential
+Programming is a part of *management*. People do not usually talk about it, but it is essential
 to our approach. Today's children and teenagers have little interaction with the physical
-world and, even more so, have no experience of controlling *physical* systems. Inside the
-four walls of a city apartment, they usually control only digital devices — this is the
+world and, even more so, have no experience of managing *physical* systems. Inside the
+four walls of a city apartment, they usually manage only digital devices — this is the
 *virtual* world that is available to them and that is their space of freedom.
 
 Future programmers and engineers — the professionals who will use technology to change the
-world — must learn to control more complex systems, not only digital but also physical ones,
+world — must learn to manage more complex systems, not only digital but also physical ones,
 and to create such systems. In this course we talk about *cyber-physical systems*, which
 bring together the digital world, the physical world, and human activity.
 
-The figure shows how the process of control in the physical world and programming are
+The figure shows how the process of management in the physical world and programming are
 connected:
 
-![The control cycle: control, modeling, programming](images/control-cycle.png)
+![The management cycle: management, modeling, programming](images/control-cycle.png)
 
-1.  Any control is connected with human activity or with a physical process happening in
+1.  Any management is connected with human activity or with a physical process happening in
     reality. In today's world we often use *digital control systems* for this. For example,
     in a smart greenhouse the control system turns pumps and fans on and off.
-2.  To control a process or an object, we analyze it and build its model — we *model* it,
+2.  To manage a process or an object, we analyze it and build its model — we *model* it,
     that is, we pick out the parameters that really matter. In a smart greenhouse we do not
-    control the genetic makeup of our plant or the bacteria in the soil, but we can change
+    manage the genetic makeup of our plant or the bacteria in the soil, but we can change
     the soil moisture by watering it and influence the lighting and ventilation of the
     greenhouse.
 3.  To turn this model into real control actions, we need to write a *program*. Any control
     program or algorithm always relies on a model. The program itself, placed in a
-    digital control device, influences reality. This closes the control cycle, in which
+    digital control device, influences reality. This closes the management cycle, in which
     programming plays a key role.
 
-In this course we will learn to go through such control cycles, to identify the model behind
-a program, and to create our own programs that control systems in the virtual and the real
+In this course we will learn to go through such management cycles, to identify the model behind
+a program, and to create our own programs that manage systems in the virtual and the real
 world.
 
-## The history of controlling autonomous systems
+## The history of managing autonomous systems
 
-The control of technical systems and programming share a history that goes back to the
+The management of technical systems and programming share a history that goes back to the
 Industrial Revolution. When machines began to replace human labor, engineers started
-thinking about how to control production processes *automatically*. One of the first control
+thinking about how to manage production processes *automatically*. One of the first control
 devices, created at the end of the 18th century, was the [*Watt
 governor*](https://en.wikipedia.org/wiki/Centrifugal_governor), which turned the rotation
 speed of a shaft into a control action that, in turn, affected the supply of oxygen to the
@@ -71,7 +71,7 @@ best-known one.
 
 ![The von Neumann architecture](images/von-neumann-architecture.png)
 
-The next step in the control revolution was the appearance, in the middle of the 20th
+The next step in the management revolution was the appearance, in the middle of the 20th
 century, of the *computer* with the von Neumann architecture, which is still with us today.
 Such a computer is controlled by a *program*, and this made it possible to move from a
 specific control system to a universal control machine — a machine that can control any
@@ -87,7 +87,7 @@ control modes. This radically changes the approach to engineering. Today's engin
 programmers must understand the history and evolution of control systems and, of course,
 master all these tools, including working with artificial intelligence.
 
-## How are autonomous systems controlled today?
+## How are autonomous systems managed today?
 
 Building autonomous systems today relies on scientific advances related to *chaos theory*.
 Our world is not as simple as it seemed to the scientists of the early modern period: a huge
@@ -116,7 +116,7 @@ able to carry these approaches over into reality, because we will rise to the le
 ideal.
 
 The most complex *cyber-physical systems* combine computations distributed in space and time
-with various physical processes that have to be controlled. Cyber-physical systems are all
+with various physical processes that have to be managed. Cyber-physical systems are all
 around us. We see them in delivery and taxi services, in smart homes, and in satellite
 internet.
 
@@ -130,9 +130,9 @@ system — measuring the parameters of the environment, controlling pumps, and s
 The developer will build the system based on *a model of the crop* — which parameters of the
 plant really matter for growing it. The engineer creating the system will also rely on a
 certain *ontology*, a view of the world. Depending on the chosen model and the ontology
-behind it, engineers and programmers will create very different control systems. In
+behind it, engineers and programmers will create very different management systems. In
 agriculture we can see two diametrically opposite examples that require very different
-control systems:
+management systems:
 
 1.  Industrial agriculture, where we need to minimize the number of living species in the
     area so that no pests or pathogenic bacteria get in the way of the plant. The quality of
@@ -148,17 +148,17 @@ situation, implement the model in a control device, program it, and evaluate the
 its work.
 
 ![The skills of a programmer: construction, analysis, modeling,
-control](images/programmer-skills.png)
+management](images/programmer-skills.png)
 
 That is why *programming* in the 21st century means not just writing code but also having
 many skills and abilities:
 
 - to *construct* a program or a system from ready-made elements, drawing on the whole wealth
   of human knowledge;
-- to *analyze* real processes and understand how they work in order to control them;
+- to *analyze* real processes and understand how they work in order to manage them;
 - to *model*, that is, to create ideal representations of real processes, picking out the
   characteristics that matter for their work;
-- to *control*, putting the solution into practice and evaluating its result.
+- to *manage*, putting the solution into practice and evaluating its result.
 
 
 ## State machine programming
@@ -221,7 +221,7 @@ State machine diagrams are a good place to start learning programming for severa
 1.  **The simplicity and power of the event-driven approach.** Unlike popular imperative
     programming languages (such as the visual language Scratch or the text languages Pascal
     and Python), the event-driven language of state machines combines ease of understanding
-    with developing a way of thinking based on modeling and controlling real processes.
+    with developing a way of thinking based on modeling and managing real processes.
 2.  **Adapted for beginners.** The state machine language can be presented as simple icons
     adapted for beginner programmers and can even be used in games.
 3.  **A holistic view and step-by-step refinement.** The hierarchical state machine language
