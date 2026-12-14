@@ -9,14 +9,14 @@ practical problem. In the game "Apiary Defence" you can not only play through mo
 difficult levels with waves of enemy drones but also experiment and practice on a special
 level, the "Training Arena".
 
-## The "Training Arena" level
+## The "Training Arena"
 
 The **"Training Arena"** allows you to freely place both your own drones and enemy drones, 
 including as an endless wave. You can even place enemies of any kind and study
 their behavior, even if you have not met them in the game yet. As on a normal level, the
 game goes on until you destroy all the enemies or your base is completely destroyed.
 
-![The "Training Arena" level](images/apiary-polygon.jpg)
+![The "Training Arena"](images/apiary-polygon.jpg)
 
 You can use the "Training Arena" to practice the tactics and programs you need to complete the
 game, but in a more convenient and controllable setting. For example, you can try placing
