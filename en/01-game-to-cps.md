@@ -33,10 +33,10 @@ world — must learn to manage more complex systems, not only digital but also p
 and to create such systems. In this course we talk about *cyber-physical systems*, which
 bring together the digital world, the physical world, and human activity.
 
-The figure shows how the process of management in the physical world and programming are
+The figure shows how the process of control in the physical world and programming are
 connected:
 
-![The management cycle: management, modeling, programming](images/control-cycle.png)
+![The control cycle: controlling, modeling, programming](images/control-cycle.png)
 
 1.  Any management is connected with human activity or with a physical process happening in
     reality. In today's world we often use *digital control systems* for this. For example,
@@ -148,7 +148,7 @@ situation, implement the model in a control device, program it, and evaluate the
 its work.
 
 ![The skills of a programmer: construction, analysis, modeling,
-management](images/programmer-skills.png)
+control](images/programmer-skills.png)
 
 That is why *programming* in the 21st century means not just writing code but also having
 many skills and abilities:
@@ -158,7 +158,7 @@ many skills and abilities:
 - to *analyze* real processes and understand how they work in order to manage them;
 - to *model*, that is, to create ideal representations of real processes, picking out the
   characteristics that matter for their work;
-- to *manage*, putting the solution into practice and evaluating its result.
+- to *control and manage*, putting the solution into practice and evaluating its result.
 
 
 ## State machine programming
