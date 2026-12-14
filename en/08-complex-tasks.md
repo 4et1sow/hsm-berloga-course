@@ -7,24 +7,24 @@
 In this module, we will apply our knowledge of the HSM language to solve a difficult
 practical problem. In the game "Apiary Defence" you can not only play through more and more
 difficult levels with waves of enemy drones but also experiment and practice on a special
-level, the "Polygon".
+level, the "Training Arena".
 
-## The "Polygon" level
+## The "Training Arena" level
 
-The **"Polygon"** allows you to freely place both your own drones and enemy drones, 
+The **"Training Arena"** allows you to freely place both your own drones and enemy drones, 
 including as an endless wave. You can even place enemies of any kind and study
 their behavior, even if you have not met them in the game yet. As on a normal level, the
 game goes on until you destroy all the enemies or your base is completely destroyed.
 
-![The "Polygon" level](images/apiary-polygon.jpg)
+![The "Training Arena" level](images/apiary-polygon.jpg)
 
-You can use the "Polygon" to practice the tactics and programs you need to complete the
+You can use the "Training Arena" to practice the tactics and programs you need to complete the
 game, but in a more convenient and controllable setting. For example, you can try placing
 difficult enemies and testing your best programs on them.
 
-The "Polygon" is also good for solving difficult programming problems without annoying
+The "Training Arena" is also good for solving difficult programming problems without annoying
 enemies distracting you. This is exactly what we are going to do. Let us look at the
-following difficult problem, which we suggest solving on the "Polygon".
+following difficult problem, which we suggest solving on the "Training Arena".
 
 ### Problem
 
