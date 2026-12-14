@@ -22,15 +22,15 @@ are called "triggers", following the naming rules in UML 2.5.1.
 
 Let's look at an example we already know: the modified "Stapler" program from [Module
 3](03-apiary-defence.md). In an HSM diagram, states are connected by the arrows of
-*transitions*. Each transition is labeled with an event, shown here by two icons in a
-yellow frame. Events have names, often phrased as a completed action, for example,
+*transitions*. Each transition is labeled with a trigger, shown here by two icons in a
+yellow frame. Triggers have names, often phrased as a completed action, for example,
 "`target lost`", "`timer expired`", "`door_open`", and so on. The direction of the arrow shows
-how the state changes when this event occurs.
+how the state changes when this trigger occurs.
 
 Such transitions are called *external*: the trigger on them leads to a change of state in the
 state machine. When the "`Scaner`" module (*Сканер*) detects a target, the drone goes from
 the "`Scan`" state to the "`Combat::Approach`" state. A state cannot have two identical outgoing
-transitions with the same event and no mutually exclusive conditions. Otherwise the
+transitions with the same trigger and no mutually exclusive conditions. Otherwise the
 behavior of the state machine is undefined — it is unclear which of them will fire.
 Transitions can have *guard conditions*; they are written in square brackets after the
 event symbol and will be discussed later. Note that transitions whose arrow returns to the
@@ -66,7 +66,7 @@ A good example of working with events is the problem of measuring the game field
 the game. How big is it?
 
 > Find out the exact length of the field using a drone as a measuring instrument.
-> Hint: use the "`Navigation`" module (*Навигация*).
+> Hint: use the "`Navigation`" module.
 
 ### Solution walkthrough
 
